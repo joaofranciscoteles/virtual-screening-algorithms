@@ -1,0 +1,13 @@
+rank,name,best_affinity,mean_affinity,n_poses,pose_file
+1,indinavir,-11.197,-9.998,9,poses/indinavir_poses.pdbqt
+2,nelfinavir,-10.798,-9.763,9,poses/nelfinavir_poses.pdbqt
+3,lopinavir,-10.72,-9.747,9,poses/lopinavir_poses.pdbqt
+4,saquinavir,-10.185,-9.716,9,poses/saquinavir_poses.pdbqt
+5,tipranavir,-10.126,-9.792,9,poses/tipranavir_poses.pdbqt
+6,atazanavir,-9.913,-8.521,9,poses/atazanavir_poses.pdbqt
+7,ritonavir,-9.703,-9.153,9,poses/ritonavir_poses.pdbqt
+8,darunavir,-9.074,-8.669,9,poses/darunavir_poses.pdbqt
+9,amprenavir,-8.175,-7.87,9,poses/amprenavir_poses.pdbqt
+10,ibuprofen,-6.948,-6.392,9,poses/ibuprofen_poses.pdbqt
+11,caffeine,-5.49,-5.349,9,poses/caffeine_poses.pdbqt
+12,metformin,-4.665,-4.479,9,poses/metformin_poses.pdbqt

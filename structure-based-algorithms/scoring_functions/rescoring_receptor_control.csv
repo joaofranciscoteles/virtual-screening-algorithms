@@ -1,0 +1,3 @@
+evaluation,auc_with_receptor,auc_ligand_only
+"held-out, same target",0.95,0.961
+unseen target family,0.737,0.716

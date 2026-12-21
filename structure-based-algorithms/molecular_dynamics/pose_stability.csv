@@ -1,0 +1,2 @@
+frames,length_ps,backbone_rmsd_mean,ligand_rmsd_mean,ligand_rmsd_max,fraction_below_threshold,ligand_drift_A_per_ns,pose_retained
+100,198.0,1.63,1.31,1.69,1.0,0.35,True

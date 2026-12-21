@@ -1,0 +1,42 @@
+# --- Local notes and drafts -------------------------------------------------
+guia_notebook_*.md
+explicacao_*.md
+discussao/
+
+# --- Example data downloaded by the notebooks --------------------------------
+# Every notebook fetches what it needs from RCSB PDB, DUD-E or PubChem on the
+# first run, so these are not versioned. The two hand-curated inputs that cannot
+# be downloaded (cdk2.fasta, hiv_protease_library.csv) are committed.
+**/data/**/*.pdb
+**/data/**/*.cif
+**/data/**/*.mol2
+**/data/**/*.ism
+**/data/**/*.sdf
+**/data/**/*.sdf.gz
+**/data/**/*.dcd
+**/data/**/*.xtc
+# Simulation logs written next to the trajectory they describe
+**/data/*_equilibration.csv
+**/data/*_production.csv
+
+# --- Working directories created while a notebook runs -----------------------
+**/fpocket_runs/
+**/models/
+**/poses/
+*.pdbqt
+*.log
+
+# --- Python / Jupyter --------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# --- Editors and OS ----------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
