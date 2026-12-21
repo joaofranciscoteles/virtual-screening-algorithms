@@ -1,0 +1,20 @@
+# Pip-installable dependencies.
+# The structure-based notebooks that use OpenMM, OpenFF, MDTraj, PDBFixer, Fpocket or
+# Modeller need the conda environment in environment.yml instead: those packages are not
+# on PyPI.
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.4
+rdkit>=2024.3.1
+biopython>=1.83
+jupyterlab>=4.0
+# scoring_functions (CNN rescoring)
+torch>=2.2
+# molecular_docking and scoring_functions (ligand preparation for AutoDock Vina)
+meeko>=0.5
+#
+# External programs, installed separately:
+#   AutoDock Vina  https://github.com/ccsb-scripps/AutoDock-Vina/releases
+#   Fpocket        conda install -c conda-forge fpocket   (no native Windows build)
+#   Modeller       conda install -c salilab modeller      (academic licence key required)

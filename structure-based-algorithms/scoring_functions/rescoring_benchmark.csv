@@ -1,0 +1,5 @@
+scoring function,AUC,BEDROC,EF1%,EF5%,evaluation
+docking (Vina),0.811,0.974,4.24,3.18,"held-out, same target"
+CNN rescoring,0.95,1.0,4.24,4.24,"held-out, same target"
+docking (Vina),0.332,0.001,0.0,0.0,unseen target family
+CNN rescoring,0.737,0.257,0.0,1.33,unseen target family

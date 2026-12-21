@@ -1,0 +1,4 @@
+# hot-spot residues, ranked by mean MM-GBSA contribution
+residues: ASP93, ASP289, ILE179, SER96, GLN134, THR292, VAL130, PHE169
+mdtraj:   resSeq 93 or resSeq 96 or resSeq 130 or resSeq 134 or resSeq 169 or resSeq 179 or resSeq 289 or resSeq 292
+pymol:    resi 93+96+130+134+169+179+289+292
