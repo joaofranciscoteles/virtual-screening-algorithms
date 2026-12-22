@@ -2,6 +2,9 @@
 guia_notebook_*.md
 explicacao_*.md
 discussao/
+PROGRESS.md
+inventario_*.md
+relatorio_*.md
 
 # --- Example data downloaded by the notebooks --------------------------------
 # Every notebook fetches what it needs from RCSB PDB, DUD-E or PubChem on the

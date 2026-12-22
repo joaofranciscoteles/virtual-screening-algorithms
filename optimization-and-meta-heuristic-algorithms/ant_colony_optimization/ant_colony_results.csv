@@ -1,0 +1,16 @@
+method,run,iterations,evaluations,best_energy,rmsd,reproduced
+random sampling,0,2000,100000,-6.553,5.074,False
+random sampling,1,2000,100000,-6.58,3.054,False
+random sampling,2,2000,100000,-6.516,6.683,False
+random sampling,3,2000,100000,-5.112,2.272,False
+random sampling,4,2000,100000,-6.173,5.685,False
+ant colony,0,2000,100000,-8.583,10.023,False
+ant colony,1,2000,100000,-7.448,7.416,False
+ant colony,2,2000,100000,-9.636,7.931,False
+ant colony,3,2000,100000,-9.646,6.577,False
+ant colony,4,2000,100000,-9.349,7.695,False
+ant colony + local refinement,0,972,100000,-10.866,6.694,False
+ant colony + local refinement,1,913,100043,-12.943,0.415,True
+ant colony + local refinement,2,918,100000,-11.19,6.794,False
+ant colony + local refinement,3,906,100045,-11.525,1.979,True
+ant colony + local refinement,4,893,100000,-13.102,0.808,True

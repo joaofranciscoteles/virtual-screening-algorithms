@@ -9,6 +9,8 @@ scikit-learn>=1.4
 rdkit>=2024.3.1
 biopython>=1.83
 jupyterlab>=4.0
+# monte_carlo_and_mcmc (BFGS local refinement, scipy.optimize.minimize)
+scipy>=1.11
 # scoring_functions (CNN rescoring)
 torch>=2.2
 # molecular_docking and scoring_functions (ligand preparation for AutoDock Vina)

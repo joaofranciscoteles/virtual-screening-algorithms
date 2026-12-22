@@ -1,0 +1,5 @@
+method,energy -8.0,energy -10.0,energy -11.0,energy -12.0
+GA,0.06 s (5/5),0.06 s (2/5),0.07 s (1/5),0.11 s (1/5)
+PSO,0.06 s (5/5),0.14 s (1/5),not reached (0/5),not reached (0/5)
+PSO+LS,0.04 s (5/5),0.17 s (5/5),0.88 s (5/5),1.28 s (2/5)
+multistart LS,0.04 s (5/5),0.51 s (5/5),0.83 s (5/5),1.54 s (1/5)

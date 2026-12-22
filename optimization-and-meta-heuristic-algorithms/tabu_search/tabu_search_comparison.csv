@@ -1,0 +1,21 @@
+method,run,evaluations,best_energy,rmsd,reproduced
+GA,0,100050,-9.012,6.773,False
+GA,1,100050,-11.129,6.642,False
+GA,2,100050,-10.293,7.23,False
+GA,3,100050,-7.671,5.278,False
+GA,4,100050,-8.683,6.571,False
+tabu,0,100021,-10.322,1.096,True
+tabu,1,100021,-10.477,7.08,False
+tabu,2,100021,-11.13,2.371,False
+tabu,3,100021,-9.716,3.572,False
+tabu,4,100021,-11.528,1.513,True
+tabu+LS,0,100003,-10.352,6.218,False
+tabu+LS,1,100010,-11.785,0.944,True
+tabu+LS,2,100010,-10.434,7.869,False
+tabu+LS,3,100015,-8.928,6.71,False
+tabu+LS,4,100001,-11.203,0.947,True
+no memory,0,100021,-11.695,2.365,False
+no memory,1,100021,-11.601,2.21,False
+no memory,2,100021,-10.499,6.339,False
+no memory,3,100021,-11.349,2.786,False
+no memory,4,100021,-12.673,1.002,True
