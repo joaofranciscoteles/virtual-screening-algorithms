@@ -25,6 +25,8 @@ discussao/
 **/poses/
 *.pdbqt
 *.log
+# Rankings written by the machine-learning notebooks on every run
+**/*_predictions.csv
 
 # --- Python / Jupyter --------------------------------------------------------
 __pycache__/
