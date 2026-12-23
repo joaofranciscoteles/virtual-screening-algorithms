@@ -13,6 +13,10 @@ jupyterlab>=4.0
 scipy>=1.11
 # scoring_functions and generative_ai (neural networks)
 torch>=2.2
+# graph_neural_networks (message passing over molecular graphs)
+torch_geometric>=2.5
+# drawing molecules into figures (rdkit.Chem.Draw)
+pillow>=10.0
 # other-and-emerging-approaches (downloading the ChEMBL example sets)
 chembl_webresource_client>=0.10
 # molecular_docking and scoring_functions (ligand preparation for AutoDock Vina)

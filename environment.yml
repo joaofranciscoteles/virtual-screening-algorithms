@@ -34,6 +34,7 @@ dependencies:
   - pip
   - pip:
       - meeko
+      - torch_geometric
       - chembl_webresource_client
 #
 # The AutoDock Vina executable is not a conda package in all channels: download it from
