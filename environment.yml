@@ -5,6 +5,8 @@ channels:
 dependencies:
   - python=3.11
   # core
+  # force OpenBLAS: some MKL builds crash the interpreter with no error message
+  - libblas=*=*openblas
   - numpy
   - pandas
   - matplotlib

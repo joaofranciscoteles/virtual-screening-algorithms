@@ -137,9 +137,9 @@ Three external programs are installed separately:
 | Fpocket | `active_site_and_cavity_identification` | `conda install -c conda-forge fpocket`; no native Windows build, so use WSL or Linux |
 | Modeller | `homology_modeling` | Free for academic non-profit institutions, but it needs a licence key requested at [salilab.org](https://salilab.org/modeller/registration.html) |
 
-`homology_modeling` is the one notebook published **without stored outputs**, because that
-licence key cannot be bundled. Its text describes what the run produces; everything else in the
-repository can be read as it stands.
+`homology_modeling` needs that licence key to run, so its stored outputs come from a run on a
+licensed machine. A reader without a key can still read the notebook as it stands, like every
+other one in the repository, but cannot reproduce it.
 
 ## Data
 
