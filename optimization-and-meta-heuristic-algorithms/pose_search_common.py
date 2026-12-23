@@ -743,15 +743,26 @@ def convergence_frame(results):
 def plot_convergence(traces, reference_energy=None, ax=None, colours=("#4C72B0", "#DD8452", "#55A868")):
     """Median running best energy per method, with the spread across repetitions."""
     ax = ax or plt.subplots(figsize=(7, 4.2))[1]
+    lowest_median = None
     for (method, group), colour in zip(traces.groupby("method", sort=False), colours):
         curves = group.pivot_table(index="evaluations", columns="run",
                                    values="best_energy").ffill()
-        ax.plot(curves.index, curves.median(axis=1), label=method, color=colour)
+        median = curves.median(axis=1)
+        lowest_median = min(float(median.min()),
+                            lowest_median if lowest_median is not None else float(median.min()))
+        ax.plot(curves.index, median, label=method, color=colour)
         ax.fill_between(curves.index, curves.min(axis=1), curves.max(axis=1),
                         alpha=0.15, color=colour)
     if reference_energy is not None:
         ax.axhline(reference_energy, color="grey", linestyle="--", linewidth=1,
                    label="experimental pose")
+    # Both ends of the axis are clipped to the range where the comparison happens. The first
+    # evaluations start from random poses whose energy is orders of magnitude above anything
+    # that follows, and the shaded spread can dip well below every median curve; left to
+    # autoscale, the whole comparison collapses into a flat line at the bottom of the figure.
+    floor = min(lowest_median, reference_energy) if reference_energy is not None else lowest_median
+    ax.set_ylim(floor - 1.0,
+                float(traces.groupby("method")["best_energy"].quantile(0.9).max()))
     ax.set_xlabel("energy evaluations")
     ax.set_ylabel("best energy found")
     ax.set_title("Convergence under an equal evaluation budget")
