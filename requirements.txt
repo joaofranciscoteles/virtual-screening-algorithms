@@ -11,8 +11,10 @@ biopython>=1.83
 jupyterlab>=4.0
 # monte_carlo_and_mcmc (BFGS local refinement, scipy.optimize.minimize)
 scipy>=1.11
-# scoring_functions (CNN rescoring)
+# scoring_functions and generative_ai (neural networks)
 torch>=2.2
+# other-and-emerging-approaches (downloading the ChEMBL example sets)
+chembl_webresource_client>=0.10
 # molecular_docking and scoring_functions (ligand preparation for AutoDock Vina)
 meeko>=0.5
 #

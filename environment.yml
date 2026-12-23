@@ -25,7 +25,7 @@ dependencies:
   - mdtraj
   # cavity detection
   - fpocket
-  # machine learning (scoring_functions)
+  # machine learning (scoring_functions, generative_ai)
   - pytorch
   # homology modeling: needs an academic licence key after installation
   # (https://salilab.org/modeller/registration.html)
@@ -34,6 +34,7 @@ dependencies:
   - pip
   - pip:
       - meeko
+      - chembl_webresource_client
 #
 # The AutoDock Vina executable is not a conda package in all channels: download it from
 # https://github.com/ccsb-scripps/AutoDock-Vina/releases and put it on PATH.

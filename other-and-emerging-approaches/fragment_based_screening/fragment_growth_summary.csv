@@ -1,0 +1,5 @@
+round,substituent,position,smiles,score,heavy atoms,ligand efficiency,analogues docked,score gained,analogues,"corr(score, size)",same-size peers,winner,peer mean,z below peers,rank among peers
+0,(starting fragment),,O=C(O)c1ccc(OCc2ccccc2)cn1,-11.863621255305986,17,-0.6978600738415286,0,,,,,,,,
+1,pyridin-4-yl,11.0,O=C(O)c1ccc(OCc2cccc(-c3ccncc3)c2)cn1,-13.712244871599626,23,-0.5961845596347664,108,-1.85,108.0,-0.48,18.0,-13.71,-11.79,2.28,1/18
+2,phenyl,12.0,O=C(O)c1ccc(OCc2ccc(-c3ccccc3)c(-c3ccncc3)c2)cn1,-15.49292360567446,29,-0.5342387450232572,162,-1.78,162.0,-0.37,27.0,-15.49,-13.35,1.8,1/27
+3,carboxyl,15.0,O=C(O)c1cccc(-c2ccc(COc3ccc(C(=O)O)nc3)cc2-c2ccncc2)c1,-17.32606039834934,32,-0.5414393874484169,132,-1.83,132.0,0.04,44.0,-17.33,-13.64,2.7,1/44

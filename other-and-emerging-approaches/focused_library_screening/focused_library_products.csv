@@ -1,0 +1,531 @@
+product_id,reaction,smiles,block_pairs,docking_score,n_heavy_atoms,n_torsions,docking_seconds,docking_error,selected_by_two_stage,among_best
+aci05+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)c1cnn2ccccc12,aci05+ami20,-15.435724680325235,24,4,0.6593287020000389,,True,True
+aci17+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)c1cnc2ccccn12,aci17+ami20,-14.98518922201492,24,4,0.6901496809998662,,False,True
+aci16+ami06,amide,Cn1c(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc2ccccc21,aci16+ami06,-14.888305354543434,24,4,0.4970859569998538,,False,True
+aci16+ami07,amide,Cc1cncc2ccc(NC(=O)c3cc4ccccc4n3C)cc12,aci16+ami07,-14.886228012187466,24,3,0.5923835339999641,,True,True
+aci15+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)c1cn2ccccc2n1,aci15+ami06,-14.64856734396582,23,4,0.6790650589998677,,False,True
+aci03+ami20,amide,O=C(Cc1ccccc1)Nc1ccc(-c2ccncc2)cc1,aci03+ami20,-14.467240276683448,22,5,0.6887600899999597,,False,True
+aci04+ami06,amide,CC(C)(C)c1ccc(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc1,aci04+ami06,-14.429808565530552,24,4,0.593118289999893,,False,True
+aci06+ami07,amide,Cc1cncc2ccc(NC(=O)C3COc4ccccc4O3)cc12,aci06+ami07,-14.413927276199958,24,3,0.6002020710000124,,True,True
+aci06+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)C1COc2ccccc2O1,aci06+ami01,-14.391895127586375,24,4,0.6456641100000979,,False,True
+aci06+ami05,amide,O=C(Nc1ccc2cnccc2c1)C1COc2ccccc2O1,aci06+ami05,-14.27883191781889,23,3,0.43891279200011013,,True,True
+aci06+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)C1COc2ccccc2O1,aci06+ami06,-14.239422392338312,24,4,0.6745262689998981,,False,True
+aci12+ami20,amide,COC(=O)c1ccc(C(=O)Nc2ccc(-c3ccncc3)cc2)cc1,aci12+ami20,-14.184867407134547,25,6,0.7380607089999103,,False,True
+aci05+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)c1cnn2ccccc12,aci05+ami01,-14.16523193305827,23,4,0.6359791209999912,,False,True
+aci12+ami07,amide,COC(=O)c1ccc(C(=O)Nc2ccc3cncc(C)c3c2)cc1,aci12+ami07,-14.151860898144617,24,5,0.6835951390000901,,False,True
+aci15+ami07,amide,Cc1cncc2ccc(NC(=O)c3cn4ccccc4n3)cc12,aci15+ami07,-14.121780074934987,23,3,0.5705288990000099,,True,True
+aci17+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2cnc3ccccn23)c1,aci17+ami02,-14.083853104095441,22,5,0.7465529429998696,,False,True
+aci04+ami07,amide,Cc1cncc2ccc(NC(=O)c3ccc(C(C)(C)C)cc3)cc12,aci04+ami07,-14.02385894018603,24,3,0.5915307650000159,,False,True
+aci06+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)C1COc2ccccc2O1,aci06+ami20,-14.018371897472058,25,4,0.6603766639998412,,True,True
+aci01+ami05,amide,CN(C)c1ccc(C(=O)Nc2ccc3cnccc3c2)cc1,aci01+ami05,-13.973258436066153,22,4,0.5907498120000128,,True,True
+aci10+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)c1ccc(F)cc1,aci10+ami20,-13.867445228605986,22,4,0.6098957609999616,,False,True
+aci16+ami08,amide,C[C@@H](NC(=O)c1cc2ccccc2n1C)c1ccccc1,aci16+ami08,-13.84731389729845,21,4,0.48029886799986343,,False,True
+aci04+ami05,amide,CC(C)(C)c1ccc(C(=O)Nc2ccc3cnccc3c2)cc1,aci04+ami05,-13.79198600178013,23,3,0.4408385229999112,,False,True
+aci16+ami11,amide,COc1cccc(CN(C)C(=O)c2cc3ccccc3n2C)c1,aci16+ami11,-13.781851071213888,23,5,0.6975435530000595,,True,True
+aci02+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)c1ccccc1,aci02+ami20,-13.764441684799767,21,4,0.6398436629999651,,False,True
+aci12+ami06,amide,COC(=O)c1ccc(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc1,aci12+ami06,-13.753787526065738,24,6,0.7320327120000911,,False,True
+aci16+ami20,amide,Cn1c(C(=O)Nc2ccc(-c3ccncc3)cc2)cc2ccccc21,aci16+ami20,-13.712808943324015,25,4,0.48958763799987537,,True,False
+aci14+ami06,amide,COc1cccc(CC(=O)Nc2ccc(-c3cn[nH]c3)cc2)c1,aci14+ami06,-13.695084730440236,23,6,0.7395933099999183,,False,False
+aci15+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)c1cn2ccccc2n1,aci15+ami01,-13.684640854135898,23,4,0.6349746029998187,,False,False
+aci17+ami07,amide,Cc1cncc2ccc(NC(=O)c3cnc4ccccn34)cc12,aci17+ami07,-13.658170224229641,23,3,0.5716716160000033,,False,False
+aci12+ami05,amide,COC(=O)c1ccc(C(=O)Nc2ccc3cnccc3c2)cc1,aci12+ami05,-13.656739966031488,23,5,0.6625901150000573,,False,False
+aci14+ami07,amide,COc1cccc(CC(=O)Nc2ccc3cncc(C)c3c2)c1,aci14+ami07,-13.597222585672483,23,5,0.747332144999973,,True,False
+aci15+ami17,amide,COc1cccc(C(CO)NC(=O)c2cn3ccccc3n2)c1,aci15+ami17,-13.580058720372017,23,6,0.5340937469998153,,True,False
+aci06+ami08,amide,C[C@@H](NC(=O)C1COc2ccccc2O1)c1ccccc1,aci06+ami08,-13.544274917366527,21,4,0.5628553249998731,,False,False
+aci15+ami05,amide,O=C(Nc1ccc2cnccc2c1)c1cn2ccccc2n1,aci15+ami05,-13.541610765263732,22,3,0.5410959209998509,,True,False
+aci06+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)C1COc2ccccc2O1,aci06+ami15,-13.529551113805125,24,5,0.7060241229999065,,True,False
+aci14+ami20,amide,COc1cccc(CC(=O)Nc2ccc(-c3ccncc3)cc2)c1,aci14+ami20,-13.511618110222885,24,6,0.766772562999904,,True,False
+aci05+ami07,amide,Cc1cncc2ccc(NC(=O)c3cnn4ccccc34)cc12,aci05+ami07,-13.496792731644794,23,3,0.40397183599998243,,True,False
+aci12+ami02,amide,COC(=O)c1ccc(C(=O)N[C@H](C)c2cccc(OC)c2)cc1,aci12+ami02,-13.46452167351256,23,7,0.8032228219999524,,False,False
+aci11+ami20,amide,COc1ccc(C(=O)Nc2ccc(-c3ccncc3)cc2)cc1,aci11+ami20,-13.452545541237777,23,5,0.39881816199999776,,False,False
+aci10+ami07,amide,Cc1cncc2ccc(NC(=O)c3ccc(F)cc3)cc12,aci10+ami07,-13.44555383769718,21,3,0.5511817870001323,,False,False
+aci05+ami05,amide,O=C(Nc1ccc2cnccc2c1)c1cnn2ccccc12,aci05+ami05,-13.442244652083577,22,3,0.5746196039999631,,True,False
+aci16+ami05,amide,Cn1c(C(=O)Nc2ccc3cnccc3c2)cc2ccccc21,aci16+ami05,-13.428844139955684,23,3,0.5206334290000996,,True,False
+aci03+ami07,amide,Cc1cncc2ccc(NC(=O)Cc3ccccc3)cc12,aci03+ami07,-13.42053838376394,21,4,0.6185977919999459,,False,False
+aci12+ami15,amide,COC(=O)c1ccc(C(=O)N[C@H](CO)c2c(F)cccc2F)cc1,aci12+ami15,-13.4190012748095,24,7,0.7852191970000604,,False,False
+aci06+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)C1COc2ccccc2O1,aci06+ami03,-13.417895327802292,22,3,0.5728556210001443,,True,False
+aci19+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)c1cccnc1,aci19+ami20,-13.353006609262831,21,4,0.6226887290001741,,False,False
+aci17+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)c1cnc2ccccn12,aci17+ami06,-13.311435101523292,23,4,0.652179371000102,,False,False
+aci16+ami03,amide,Cn1c(C(=O)Nc2ccc3[nH]ncc3c2)cc2ccccc21,aci16+ami03,-13.296837956758017,22,3,0.494288577999896,,True,False
+aci04+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2ccc(C(C)(C)C)cc2)c1,aci04+ami02,-13.277558826617051,23,5,0.7279784280001422,,False,False
+aci06+ami02,amide,COc1cccc([C@@H](C)NC(=O)C2COc3ccccc3O2)c1,aci06+ami02,-13.277395877811582,23,5,0.7092635599999539,,False,False
+aci09+ami20,amide,Cc1ccc(C(=O)Nc2ccc(-c3ccncc3)cc2)cc1,aci09+ami20,-13.276180430975465,22,4,0.5339458329999616,,False,False
+aci09+ami07,amide,Cc1ccc(C(=O)Nc2ccc3cncc(C)c3c2)cc1,aci09+ami07,-13.267785113901743,21,3,0.558724550000079,,False,False
+aci07+ami06,amide,COc1ccc(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc1OC,aci07+ami06,-13.265829888857382,24,6,0.7114664799998991,,False,False
+aci07+ami05,amide,COc1ccc(C(=O)Nc2ccc3cnccc3c2)cc1OC,aci07+ami05,-13.261758847184591,23,5,0.6228310850001435,,True,False
+aci07+ami07,amide,COc1ccc(C(=O)Nc2ccc3cncc(C)c3c2)cc1OC,aci07+ami07,-13.259617891155948,24,5,0.626614582000002,,True,False
+aci16+ami01,amide,Cn1c(C(=O)Nc2nc(-c3ccncc3)cs2)cc2ccccc21,aci16+ami01,-13.249598637703034,24,4,0.6465216159999727,,False,False
+aci16+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2cc3ccccc3n2C)c1,aci16+ami02,-13.23666769111481,23,5,0.7203643200000442,,False,False
+aci16+ami13,amide,Cn1c(C(=O)NCc2ccccc2)cc2ccccc21,aci16+ami13,-13.217986089363857,20,4,0.6445333199999368,,False,False
+aci18+ami06,amide,CN(C)C(C(=O)Nc1ccc(-c2cn[nH]c2)cc1)c1ccccc1,aci18+ami06,-13.205801938288786,24,6,0.4449383219998708,,False,False
+aci03+ami05,amide,O=C(Cc1ccccc1)Nc1ccc2cnccc2c1,aci03+ami05,-13.204945969569941,20,4,0.5429734620001909,,False,False
+aci04+ami19,amide,CC(C)(C)c1ccc(C(=O)NCCc2ccccc2)cc1,aci04+ami19,-13.192636496781613,21,5,0.5824791190000269,,False,False
+aci13+ami07,amide,Cc1cnn(CC(=O)Nc2ccc3cncc(C)c3c2)c1,aci13+ami07,-13.165286402980728,21,4,0.6214755500000138,,False,False
+aci06+ami09,amide,C[C@@H](NC(=O)C1COc2ccccc2O1)c1ccc(F)cc1,aci06+ami09,-13.16322159708423,22,4,0.6011209200000849,,False,False
+ary06+bor12,suzuki,CC(=O)Nc1cccc(-c2ccc3[nH]ncc3c2)c1,ary06+bor12 ary14+bor05,-13.15869644632998,19,3,0.4441474579998612,,True,False
+aci16+ami17,amide,COc1cccc(C(CO)NC(=O)c2cc3ccccc3n2C)c1,aci16+ami17,-13.135822554803083,24,6,0.7076393989998451,,True,False
+aci16+ami19,amide,Cn1c(C(=O)NCCc2ccccc2)cc2ccccc21,aci16+ami19,-13.130484402160182,21,5,0.6929762839999967,,False,False
+aci07+ami12,amide,COc1ccc(C(=O)N2Cc3ccccc3C2)cc1OC,aci07+ami12,-13.128497043973251,21,4,0.5662609870000779,,True,False
+aci11+ami03,amide,COc1ccc(C(=O)Nc2ccc3[nH]ncc3c2)cc1,aci11+ami03,-13.119159339268323,20,4,0.5763121360000696,,False,False
+aci02+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)c1ccccc1,aci02+ami06,-13.102055413173119,20,4,0.608053160000054,,False,False
+aci11+ami07,amide,COc1ccc(C(=O)Nc2ccc3cncc(C)c3c2)cc1,aci11+ami07,-13.09094352935838,22,4,0.6018820760000381,,False,False
+aci09+ami05,amide,Cc1ccc(C(=O)Nc2ccc3cnccc3c2)cc1,aci09+ami05,-13.063290054398127,20,3,0.5680213509999703,,False,False
+aci11+ami01,amide,COc1ccc(C(=O)Nc2nc(-c3ccncc3)cs2)cc1,aci11+ami01,-13.060648349222353,22,5,0.42873019500007103,,False,False
+ary11+bor05,suzuki,O=c1[nH]cc(-c2ccc3[nH]ncc3c2)c2ccccc12,ary11+bor05,-13.060566700110178,20,1,0.4204883840000093,,True,False
+aci07+ami01,amide,COc1ccc(C(=O)Nc2nc(-c3ccncc3)cs2)cc1OC,aci07+ami01,-13.04341996375639,24,6,0.469562064999991,,False,False
+aci17+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)c1cnc2ccccn12,aci17+ami01,-13.032752234507194,23,4,0.6179111120000016,,False,False
+ary09+bor12,suzuki,CC(=O)Nc1cccc(-c2ccc3[nH]nc(F)c3c2)c1,ary09+bor12 ary14+bor08,-13.011614560534236,20,3,0.3937928230000125,,True,False
+aci15+ami19,amide,O=C(NCCc1ccccc1)c1cn2ccccc2n1,aci15+ami19,-13.009659879977644,20,5,0.6784281309999187,,False,False
+aci15+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)c1cn2ccccc2n1,aci15+ami03,-13.009047720863691,21,3,0.5542016169999897,,True,False
+aci03+ami15,amide,O=C(Cc1ccccc1)N[C@H](CO)c1c(F)cccc1F,aci03+ami15,-13.006153953160625,21,6,0.7350141829999757,,False,False
+aci14+ami12,amide,COc1cccc(CC(=O)N2Cc3ccccc3C2)c1,aci14+ami12,-13.00198438052066,20,4,0.6219928030000119,,True,False
+aci10+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)c1ccc(F)cc1,aci10+ami01,-12.996885112783248,21,4,0.6190375090000089,,False,False
+aci18+ami05,amide,CN(C)C(C(=O)Nc1ccc2cnccc2c1)c1ccccc1,aci18+ami05,-12.99575228626001,23,5,0.4059813149999627,,True,False
+aci01+ami03,amide,CN(C)c1ccc(C(=O)Nc2ccc3[nH]ncc3c2)cc1,aci01+ami03,-12.993761156111429,21,4,0.5733778989999792,,True,False
+aci01+ami17,amide,COc1cccc(C(CO)NC(=O)c2ccc(N(C)C)cc2)c1,aci01+ami17,-12.991373485747642,23,7,0.8032931370000824,,True,False
+aci18+ami12,amide,CN(C)C(C(=O)N1Cc2ccccc2C1)c1ccccc1,aci18+ami12,-12.986808077901244,21,4,0.37629990199980057,,True,False
+aci14+ami01,amide,COc1cccc(CC(=O)Nc2nc(-c3ccncc3)cs2)c1,aci14+ami01,-12.986730543195256,23,6,0.7358343669998249,,False,False
+ary09+bor08,suzuki,Fc1n[nH]c2ccc(-c3ccc4[nH]nc(F)c4c3)cc12,ary09+bor08,-12.981886407562031,20,1,0.40901446499992744,,True,False
+aci17+ami17,amide,COc1cccc(C(CO)NC(=O)c2cnc3ccccn23)c1,aci17+ami17,-12.966400128519862,23,6,0.7472621420001815,,False,False
+aci05+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)c1cnn2ccccc12,aci05+ami15,-12.93737843898115,23,5,0.6736938640001426,,True,False
+aci05+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)c1cnn2ccccc12,aci05+ami03,-12.933333789116196,21,3,0.4839233679999779,,True,False
+aci06+ami12,amide,O=C(C1COc2ccccc2O1)N1Cc2ccccc2C1,aci06+ami12,-12.93179341660965,21,2,0.5022487989999718,,True,False
+aci17+ami05,amide,O=C(Nc1ccc2cnccc2c1)c1cnc2ccccn12,aci17+ami05,-12.922568238826035,22,3,0.5821500510000988,,False,False
+aci07+ami09,amide,COc1ccc(C(=O)N[C@H](C)c2ccc(F)cc2)cc1OC,aci07+ami09,-12.915079645730957,22,6,0.4294392770000286,,False,False
+aci20+ami07,amide,Cc1cncc2ccc(NC(=O)c3nccn3C)cc12,aci20+ami07,-12.908914580199179,20,3,0.45468151499994747,,False,False
+aci13+ami05,amide,Cc1cnn(CC(=O)Nc2ccc3cnccc3c2)c1,aci13+ami05,-12.902095511691162,20,4,0.6263044350000655,,False,False
+aci09+ami01,amide,Cc1ccc(C(=O)Nc2nc(-c3ccncc3)cs2)cc1,aci09+ami01,-12.870732226362888,21,4,0.6273532210000212,,False,False
+aci05+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)c1cnn2ccccc12,aci05+ami06,-12.843927268215701,23,4,0.6757659279999189,,False,False
+aci04+ami03,amide,CC(C)(C)c1ccc(C(=O)Nc2ccc3[nH]ncc3c2)cc1,aci04+ami03,-12.83339332956583,22,3,0.5230743629999779,,False,False
+aci17+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)c1cnc2ccccn12,aci17+ami03,-12.83304174878169,21,3,0.5155382279999685,,False,False
+aci01+ami07,amide,Cc1cncc2ccc(NC(=O)c3ccc(N(C)C)cc3)cc12,aci01+ami07,-12.811266203082074,23,4,0.6476204830000825,,True,False
+aci16+ami18,amide,COc1ccccc1CNC(=O)c1cc2ccccc2n1C,aci16+ami18,-12.80746279475969,22,5,0.6954363120000835,,False,False
+aci07+ami15,amide,COc1ccc(C(=O)N[C@H](CO)c2c(F)cccc2F)cc1OC,aci07+ami15,-12.79996661550491,24,7,0.4696368390000316,,True,False
+aci06+ami11,amide,COc1cccc(CN(C)C(=O)C2COc3ccccc3O2)c1,aci06+ami11,-12.793150907517548,23,5,0.7056680900000174,,True,False
+aci16+ami09,amide,C[C@@H](NC(=O)c1cc2ccccc2n1C)c1ccc(F)cc1,aci16+ami09,-12.790540469536284,22,4,0.5153880459999982,,False,False
+aci18+ami17,amide,COc1cccc(C(CO)NC(=O)C(c2ccccc2)N(C)C)c1,aci18+ami17,-12.768077602077652,24,8,0.84626186100013,,True,False
+ary03+bor06,suzuki,Cc1n[nH]c2ccc(-c3n[nH]c(=O)c4ccccc34)cc12,ary03+bor06,-12.747041944620438,21,1,0.3541728109998985,,True,False
+aci17+ami09,amide,C[C@@H](NC(=O)c1cnc2ccccn12)c1ccc(F)cc1,aci17+ami09,-12.745970609860223,21,4,0.4874186380000083,,False,False
+aci01+ami06,amide,CN(C)c1ccc(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc1,aci01+ami06,-12.742529753477367,23,5,0.6269157039998845,,False,False
+aci13+ami20,amide,Cc1cnn(CC(=O)Nc2ccc(-c3ccncc3)cc2)c1,aci13+ami20,-12.719488624027909,22,5,0.7117298399998617,,False,False
+ary06+bor06,suzuki,Cc1n[nH]c2ccc(-c3ccc4[nH]ncc4c3)cc12,ary06+bor06 ary07+bor05,-12.718909321989022,19,1,0.4098983979999957,,True,False
+aci17+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)c1cnc2ccccn12,aci17+ami15,-12.717130808926886,23,5,0.6633394100001624,,False,False
+aci03+ami17,amide,COc1cccc(C(CO)NC(=O)Cc2ccccc2)c1,aci03+ami17,-12.716941651359509,21,7,0.7872685730001194,,False,False
+ary03+bor05,suzuki,O=c1[nH]nc(-c2ccc3[nH]ncc3c2)c2ccccc12,ary03+bor05,-12.69774077525784,20,1,0.28124492500000997,,True,False
+aci04+ami20,amide,CC(C)(C)c1ccc(C(=O)Nc2ccc(-c3ccncc3)cc2)cc1,aci04+ami20,-12.67692813119955,25,4,0.6256898809999711,,False,False
+aci07+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2ccc(OC)c(OC)c2)c1,aci07+ami02,-12.670424517660365,23,7,0.7733711949999815,,False,False
+aci10+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)c1ccc(F)cc1,aci10+ami06,-12.650617841437368,21,4,0.625668621000159,,False,False
+aci12+ami03,amide,COC(=O)c1ccc(C(=O)Nc2ccc3[nH]ncc3c2)cc1,aci12+ami03,-12.647942457476594,22,5,0.6792366820000098,,False,False
+aci02+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)c1ccccc1,aci02+ami01,-12.63739965713609,20,4,0.6056644549998964,,False,False
+aci05+ami12,amide,O=C(c1cnn2ccccc12)N1Cc2ccccc2C1,aci05+ami12,-12.63202416456101,20,2,0.4928005839999514,,True,False
+aci10+ami09,amide,C[C@@H](NC(=O)c1ccc(F)cc1)c1ccc(F)cc1,aci10+ami09,-12.63149229791057,19,4,0.6136492580001232,,False,False
+aci11+ami17,amide,COc1ccc(C(=O)NC(CO)c2cccc(OC)c2)cc1,aci11+ami17,-12.627553165997828,22,7,0.8202113600000303,,False,False
+aci12+ami08,amide,COC(=O)c1ccc(C(=O)N[C@H](C)c2ccccc2)cc1,aci12+ami08,-12.619818965015597,21,6,0.7167418690000886,,False,False
+aci14+ami15,amide,COc1cccc(CC(=O)N[C@H](CO)c2c(F)cccc2F)c1,aci14+ami15,-12.618212981277594,23,7,0.8061139970000113,,True,False
+aci05+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2cnn3ccccc23)c1,aci05+ami02,-12.596418548463342,22,5,0.6240500310000243,,False,False
+aci07+ami03,amide,COc1ccc(C(=O)Nc2ccc3[nH]ncc3c2)cc1OC,aci07+ami03,-12.58600177255837,22,5,0.6348396070000035,,True,False
+aci15+ami09,amide,C[C@@H](NC(=O)c1cn2ccccc2n1)c1ccc(F)cc1,aci15+ami09,-12.569725143635798,21,4,0.4878387050000583,,False,False
+aci01+ami08,amide,C[C@@H](NC(=O)c1ccc(N(C)C)cc1)c1ccccc1,aci01+ami08,-12.56317248264889,20,5,0.7074933039998541,,False,False
+ary11+bor08,suzuki,O=c1[nH]cc(-c2ccc3[nH]nc(F)c3c2)c2ccccc12,ary11+bor08,-12.557112765993962,21,1,0.4376247599998351,,True,False
+aci13+ami01,amide,Cc1cnn(CC(=O)Nc2nc(-c3ccncc3)cs2)c1,aci13+ami01,-12.553464109161002,21,5,0.7052814740000031,,False,False
+aci06+ami04,amide,COc1cccc(CNC(=O)C2COc3ccccc3O2)c1,aci06+ami04,-12.547260553827982,22,5,0.6384160159998373,,False,False
+aci11+ami19,amide,COc1ccc(C(=O)NCCc2ccccc2)cc1,aci11+ami19,-12.544810191112658,19,6,0.41729852200001005,,False,False
+ary03+bor08,suzuki,O=c1[nH]nc(-c2ccc3[nH]nc(F)c3c2)c2ccccc12,ary03+bor08,-12.543639802611835,21,1,0.3896596000001864,,True,False
+aci15+ami18,amide,COc1ccccc1CNC(=O)c1cn2ccccc2n1,aci15+ami18,-12.54316691246017,21,5,0.6778386560001763,,False,False
+aci06+ami17,amide,COc1cccc(C(CO)NC(=O)C2COc3ccccc3O2)c1,aci06+ami17,-12.542403399078905,24,6,0.7823203760001434,,True,False
+aci17+ami19,amide,O=C(NCCc1ccccc1)c1cnc2ccccn12,aci17+ami19,-12.54051307888742,20,5,0.6672579970002062,,False,False
+aci15+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2cn3ccccc3n2)c1,aci15+ami02,-12.54033849048754,22,5,0.6679247239999313,,False,False
+aci19+ami05,amide,O=C(Nc1ccc2cnccc2c1)c1cccnc1,aci19+ami05,-12.528709484332603,19,3,0.5261767360000249,,False,False
+aci15+ami11,amide,COc1cccc(CN(C)C(=O)c2cn3ccccc3n2)c1,aci15+ami11,-12.525096276617246,22,5,0.7023291499999686,,True,False
+aci10+ami05,amide,O=C(Nc1ccc2cnccc2c1)c1ccc(F)cc1,aci10+ami05,-12.523780700401117,20,3,0.4638990420000937,,False,False
+aci17+ami12,amide,O=C(c1cnc2ccccn12)N1Cc2ccccc2C1,aci17+ami12,-12.522016809435065,20,2,0.4909068429999479,,False,False
+aci18+ami20,amide,CN(C)C(C(=O)Nc1ccc(-c2ccncc2)cc1)c1ccccc1,aci18+ami20,-12.509280773325155,25,6,0.4633163799999238,,True,False
+aci04+ami17,amide,COc1cccc(C(CO)NC(=O)c2ccc(C(C)(C)C)cc2)c1,aci04+ami17,-12.508943082232449,24,6,0.753408466999872,,False,False
+aci15+ami04,amide,COc1cccc(CNC(=O)c2cn3ccccc3n2)c1,aci15+ami04,-12.504686721247111,21,5,0.660996483999952,,False,False
+aci17+ami11,amide,COc1cccc(CN(C)C(=O)c2cnc3ccccn23)c1,aci17+ami11,-12.494988335585852,22,5,0.7182881629998974,,False,False
+aci14+ami04,amide,COc1cccc(CNC(=O)Cc2cccc(OC)c2)c1,aci14+ami04,-12.485059638866197,21,7,0.7389007890001267,,False,False
+aci12+ami11,amide,COC(=O)c1ccc(C(=O)N(C)Cc2cccc(OC)c2)cc1,aci12+ami11,-12.463941202202438,23,7,0.7748179949999212,,False,False
+aci16+ami10,amide,Cn1c(C(=O)Nc2ccccc2)cc2ccccc21,aci16+ami10,-12.458058161168054,19,3,0.5419853910000256,,False,False
+aci11+ami18,amide,COc1ccc(C(=O)NCc2ccccc2OC)cc1,aci11+ami18,-12.454314590267005,20,6,0.4178083450001395,,False,False
+aci11+ami09,amide,COc1ccc(C(=O)N[C@H](C)c2ccc(F)cc2)cc1,aci11+ami09,-12.450478211813802,20,5,0.41169554499992955,,False,False
+ary04+bor12,suzuki,CC(=O)Nc1cccc(-c2ccnc3[nH]ccc23)c1,ary04+bor12 ary14+bor03,-12.445478740892245,19,3,0.5499396000000161,,False,False
+aci01+ami18,amide,COc1ccccc1CNC(=O)c1ccc(N(C)C)cc1,aci01+ami18,-12.443147165822413,21,6,0.7540220700000191,,False,False
+aci15+ami20,amide,O=C(Nc1ccc(-c2ccncc2)cc1)c1cn2ccccc2n1,aci15+ami20,-12.441463087469463,24,4,0.6709365950000574,,True,False
+aci15+ami13,amide,O=C(NCc1ccccc1)c1cn2ccccc2n1,aci15+ami13,-12.428514112938592,19,4,0.6052795850000621,,False,False
+aci01+ami20,amide,CN(C)c1ccc(C(=O)Nc2ccc(-c3ccncc3)cc2)cc1,aci01+ami20,-12.414470567585965,24,5,0.6532162120001885,,True,False
+ary06+bor08,suzuki,Fc1n[nH]c2ccc(-c3ccc4[nH]ncc4c3)cc12,ary06+bor08 ary09+bor05,-12.409996219476191,19,1,0.4147778859999107,,True,False
+aci07+ami18,amide,COc1ccccc1CNC(=O)c1ccc(OC)c(OC)c1,aci07+ami18,-12.406410863135164,22,7,0.7903819420000673,,False,False
+aci01+ami01,amide,CN(C)c1ccc(C(=O)Nc2nc(-c3ccncc3)cs2)cc1,aci01+ami01,-12.401863417732425,23,5,0.6666782390000208,,False,False
+ary11+bor12,suzuki,CC(=O)Nc1cccc(-c2c[nH]c(=O)c3ccccc23)c1,ary11+bor12,-12.398476532989418,21,3,0.5100817519999055,,True,False
+aci04+ami18,amide,COc1ccccc1CNC(=O)c1ccc(C(C)(C)C)cc1,aci04+ami18,-12.393894036979896,22,5,0.707558760999973,,False,False
+ary11+bor06,suzuki,Cc1n[nH]c2ccc(-c3c[nH]c(=O)c4ccccc34)cc12,ary11+bor06,-12.392470954590287,21,1,0.4210294919998887,,True,False
+ary07+bor08,suzuki,Cc1n[nH]c2ccc(-c3ccc4[nH]nc(F)c4c3)cc12,ary07+bor08 ary09+bor06,-12.384516867342688,20,1,0.4167852610000864,,True,False
+aci05+ami11,amide,COc1cccc(CN(C)C(=O)c2cnn3ccccc23)c1,aci05+ami11,-12.35888187533803,22,5,0.721571726999855,,True,False
+aci06+ami18,amide,COc1ccccc1CNC(=O)C1COc2ccccc2O1,aci06+ami18,-12.35117076786105,22,5,0.7155811860000085,,False,False
+aci11+ami08,amide,COc1ccc(C(=O)N[C@H](C)c2ccccc2)cc1,aci11+ami08,-12.351083450737484,19,5,0.4312651850000293,,False,False
+aci05+ami18,amide,COc1ccccc1CNC(=O)c1cnn2ccccc12,aci05+ami18,-12.343577145142675,21,5,0.681672522000099,,False,False
+ary04+bor05,suzuki,c1cc(-c2ccc3[nH]ncc3c2)c2cc[nH]c2n1,ary04+bor05 ary06+bor03,-12.3380311429746,18,1,0.4013373559998854,,True,False
+aci03+ami01,amide,O=C(Cc1ccccc1)Nc1nc(-c2ccncc2)cs1,aci03+ami01,-12.334610996009408,21,5,0.693385360000093,,False,False
+aci07+ami20,amide,COc1ccc(C(=O)Nc2ccc(-c3ccncc3)cc2)cc1OC,aci07+ami20,-12.332223462853198,25,6,0.4426445930000682,,True,False
+aci18+ami15,amide,CN(C)C(C(=O)N[C@H](CO)c1c(F)cccc1F)c1ccccc1,aci18+ami15,-12.330914203971156,24,7,0.4758708840001873,,True,False
+ary07+bor06,suzuki,Cc1n[nH]c2ccc(-c3ccc4[nH]nc(C)c4c3)cc12,ary07+bor06,-12.2992362626836,20,1,0.4210244880000573,,True,False
+aci04+ami15,amide,CC(C)(C)c1ccc(C(=O)N[C@H](CO)c2c(F)cccc2F)cc1,aci04+ami15,-12.296659534419497,24,5,0.6882246870000017,,False,False
+aci14+ami03,amide,COc1cccc(CC(=O)Nc2ccc3[nH]ncc3c2)c1,aci14+ami03,-12.293808937587622,21,5,0.6547092169998905,,True,False
+aci11+ami04,amide,COc1ccc(C(=O)NCc2cccc(OC)c2)cc1,aci11+ami04,-12.288913531843514,20,6,0.41074515999980576,,False,False
+aci07+ami08,amide,COc1ccc(C(=O)N[C@H](C)c2ccccc2)cc1OC,aci07+ami08,-12.278741993560788,21,6,0.44920920399999886,,False,False
+aci05+ami19,amide,O=C(NCCc1ccccc1)c1cnn2ccccc12,aci05+ami19,-12.252003369476304,20,5,0.6719308900001124,,False,False
+aci07+ami17,amide,COc1cccc(C(CO)NC(=O)c2ccc(OC)c(OC)c2)c1,aci07+ami17,-12.238598824953874,24,8,0.8419344349999847,,True,False
+aci06+ami14,amide,O=C(Nc1ccncc1)C1COc2ccccc2O1,aci06+ami14,-12.230816342954817,19,3,0.562609398000177,,False,False
+ary04+bor06,suzuki,Cc1n[nH]c2ccc(-c3ccnc4[nH]ccc34)cc12,ary04+bor06 ary07+bor03,-12.228463696742127,19,1,0.4105450910001309,,True,False
+aci14+ami05,amide,COc1cccc(CC(=O)Nc2ccc3cnccc3c2)c1,aci14+ami05,-12.205252512257873,22,5,0.6327049879998867,,True,False
+aci02+ami05,amide,O=C(Nc1ccc2cnccc2c1)c1ccccc1,aci02+ami05,-12.20468653041084,19,3,0.6194078829998944,,False,False
+aci14+ami09,amide,COc1cccc(CC(=O)N[C@H](C)c2ccc(F)cc2)c1,aci14+ami09,-12.201439661668706,21,6,0.7415875720000713,,False,False
+aci10+ami11,amide,COc1cccc(CN(C)C(=O)c2ccc(F)cc2)c1,aci10+ami11,-12.199571545656363,20,5,0.6818819170000552,,False,False
+aci15+ami12,amide,O=C(c1cn2ccccc2n1)N1Cc2ccccc2C1,aci15+ami12,-12.178279034911025,20,2,0.5064681479998399,,True,False
+aci14+ami19,amide,COc1cccc(CC(=O)NCCc2ccccc2)c1,aci14+ami19,-12.177758783204181,20,7,0.8131147879998935,,False,False
+aci12+ami19,amide,COC(=O)c1ccc(C(=O)NCCc2ccccc2)cc1,aci12+ami19,-12.174616753195552,21,7,0.47226298999999017,,False,False
+ary06+bor05,suzuki,c1cc2[nH]ncc2cc1-c1ccc2[nH]ncc2c1,ary06+bor05,-12.171445078219307,18,1,0.40258710700004485,,True,False
+ary03+bor12,suzuki,CC(=O)Nc1cccc(-c2n[nH]c(=O)c3ccccc23)c1,ary03+bor12,-12.158309881345877,21,3,0.520376085999942,,True,False
+ary10+bor12,suzuki,CC(=O)Nc1cccc(-c2ncnc3[nH]cc(C)c23)c1,ary10+bor12 ary14+bor09,-12.147273172116313,20,3,0.5074759480000921,,True,False
+aci03+ami09,amide,C[C@@H](NC(=O)Cc1ccccc1)c1ccc(F)cc1,aci03+ami09,-12.145071956987856,19,5,0.42088678599998275,,False,False
+ary09+bor14,suzuki,COc1cccc(-c2ccc3[nH]nc(F)c3c2)c1,ary09+bor14,-12.141599602662643,18,2,0.2883582500001012,,False,False
+aci09+ami04,amide,COc1cccc(CNC(=O)c2ccc(C)cc2)c1,aci09+ami04,-12.136640060262012,19,5,0.6439124569999422,,False,False
+aci01+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2ccc(N(C)C)cc2)c1,aci01+ami02,-12.131976758140555,22,6,0.74279610900021,,False,False
+aci14+ami11,amide,COc1cccc(CC(=O)N(C)Cc2cccc(OC)c2)c1,aci14+ami11,-12.122201832753698,22,7,0.8212286479999875,,True,False
+aci09+ami03,amide,Cc1ccc(C(=O)Nc2ccc3[nH]ncc3c2)cc1,aci09+ami03,-12.12192389855147,19,3,0.37828089899994666,,False,False
+aci10+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2ccc(F)cc2)c1,aci10+ami02,-12.118558181765211,20,5,0.6809702020000259,,False,False
+aci10+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)c1ccc(F)cc1,aci10+ami03,-12.116458664255141,19,3,0.5380554369999118,,False,False
+aci19+ami07,amide,Cc1cncc2ccc(NC(=O)c3cccnc3)cc12,aci19+ami07,-12.116000394972302,20,3,0.5666537710001194,,False,False
+aci01+ami15,amide,CN(C)c1ccc(C(=O)N[C@H](CO)c2c(F)cccc2F)cc1,aci01+ami15,-12.11468685809858,23,6,0.737828115999946,,True,False
+aci04+ami01,amide,CC(C)(C)c1ccc(C(=O)Nc2nc(-c3ccncc3)cs2)cc1,aci04+ami01,-12.104586526942708,24,4,0.5874991600001067,,False,False
+aci17+ami18,amide,COc1ccccc1CNC(=O)c1cnc2ccccn12,aci17+ami18,-12.103326198479541,21,5,0.6846776810000392,,False,False
+aci10+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)c1ccc(F)cc1,aci10+ami15,-12.101634285684234,21,5,0.5896428400001241,,False,False
+aci09+ami06,amide,Cc1ccc(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc1,aci09+ami06,-12.095313275367218,21,4,0.45882223299986435,,False,False
+aci16+ami12,amide,Cn1c(C(=O)N2Cc3ccccc3C2)cc2ccccc21,aci16+ami12,-12.094285936920626,21,2,0.4985860250001224,,True,False
+aci11+ami05,amide,COc1ccc(C(=O)Nc2ccc3cnccc3c2)cc1,aci11+ami05,-12.084301764544792,21,4,0.5433426069998859,,False,False
+aci08+ami20,amide,CCCC(=O)Nc1ccc(-c2ccncc2)cc1,aci08+ami20,-12.077280835964899,18,5,0.6087378519998765,,False,False
+aci20+ami20,amide,Cn1ccnc1C(=O)Nc1ccc(-c2ccncc2)cc1,aci20+ami20,-12.066492165292233,21,4,0.6584736949998842,,False,False
+aci17+ami04,amide,COc1cccc(CNC(=O)c2cnc3ccccn23)c1,aci17+ami04,-12.060527700404943,21,5,0.6754173639999408,,False,False
+aci04+ami14,amide,CC(C)(C)c1ccc(C(=O)Nc2ccncc2)cc1,aci04+ami14,-12.055934932920454,19,3,0.5543533680001929,,False,False
+aci06+ami10,amide,O=C(Nc1ccccc1)C1COc2ccccc2O1,aci06+ami10,-12.05136789003562,19,3,0.5363714279999385,,False,False
+ary04+bor08,suzuki,Fc1n[nH]c2ccc(-c3ccnc4[nH]ccc34)cc12,ary04+bor08 ary09+bor03,-12.049733059061023,19,1,0.4237254600000142,,True,False
+aci07+ami04,amide,COc1cccc(CNC(=O)c2ccc(OC)c(OC)c2)c1,aci07+ami04,-12.048684531799054,22,7,0.7998467830000209,,False,False
+aci20+ami12,amide,Cn1ccnc1C(=O)N1Cc2ccccc2C1,aci20+ami12,-12.034135018170137,17,2,0.465007961000083,,False,False
+aci14+ami08,amide,COc1cccc(CC(=O)N[C@H](C)c2ccccc2)c1,aci14+ami08,-12.025995573827958,20,6,0.741557757999999,,False,False
+aci07+ami19,amide,COc1ccc(C(=O)NCCc2ccccc2)cc1OC,aci07+ami19,-12.016293838011952,21,7,0.4662573279999833,,False,False
+aci05+ami09,amide,C[C@@H](NC(=O)c1cnn2ccccc12)c1ccc(F)cc1,aci05+ami09,-12.002219329688614,21,4,0.4626818409999487,,False,False
+ary09+bor10,suzuki,Fc1cc(-c2ccc3[nH]nc(F)c3c2)ccn1,ary09+bor10 ary12+bor08,-11.985429413800404,17,1,0.4057769730000018,,False,False
+aci05+ami17,amide,COc1cccc(C(CO)NC(=O)c2cnn3ccccc23)c1,aci05+ami17,-11.956357917956028,23,6,0.7588492590000442,,True,False
+aci14+ami13,amide,COc1cccc(CC(=O)NCc2ccccc2)c1,aci14+ami13,-11.949631996525163,19,6,0.733419208999976,,False,False
+aci12+ami04,amide,COC(=O)c1ccc(C(=O)NCc2cccc(OC)c2)cc1,aci12+ami04,-11.939465697052364,22,7,0.4906168830000297,,False,False
+aci13+ami12,amide,Cc1cnn(CC(=O)N2Cc3ccccc3C2)c1,aci13+ami12,-11.931976869066917,18,3,0.3675594100000126,,False,False
+aci03+ami12,amide,O=C(Cc1ccccc1)N1Cc2ccccc2C1,aci03+ami12,-11.928352609858642,18,3,0.5950324860000364,,False,False
+aci15+ami08,amide,C[C@@H](NC(=O)c1cn2ccccc2n1)c1ccccc1,aci15+ami08,-11.924256835407315,20,4,0.5760860979999052,,False,False
+aci04+ami12,amide,CC(C)(C)c1ccc(C(=O)N2Cc3ccccc3C2)cc1,aci04+ami12,-11.917546407535783,21,2,0.46705436299998837,,False,False
+aci05+ami04,amide,COc1cccc(CNC(=O)c2cnn3ccccc23)c1,aci05+ami04,-11.91380742344909,21,5,0.6904854720000912,,False,False
+aci01+ami10,amide,CN(C)c1ccc(C(=O)Nc2ccccc2)cc1,aci01+ami10,-11.902162902838942,18,4,0.5692211559999123,,False,False
+aci05+ami08,amide,C[C@@H](NC(=O)c1cnn2ccccc12)c1ccccc1,aci05+ami08,-11.901309481582157,20,4,0.4583269779998318,,False,False
+aci15+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)c1cn2ccccc2n1,aci15+ami15,-11.898662610433568,23,5,0.6555873170000268,,True,False
+aci10+ami04,amide,COc1cccc(CNC(=O)c2ccc(F)cc2)c1,aci10+ami04,-11.894079936440589,19,5,0.6465382190001492,,False,False
+aci09+ami18,amide,COc1ccccc1CNC(=O)c1ccc(C)cc1,aci09+ami18,-11.87864500286493,19,5,0.6834935890001361,,False,False
+aci18+ami03,amide,CN(C)C(C(=O)Nc1ccc2[nH]ncc2c1)c1ccccc1,aci18+ami03,-11.872898989339484,22,5,0.4034731689998807,,True,False
+aci03+ami19,amide,O=C(Cc1ccccc1)NCCc1ccccc1,aci03+ami19,-11.869199619399243,18,6,0.7119935250000253,,False,False
+aci17+ami08,amide,C[C@@H](NC(=O)c1cnc2ccccn12)c1ccccc1,aci17+ami08,-11.867946610775101,20,4,0.4039995050000016,,False,False
+aci04+ami11,amide,COc1cccc(CN(C)C(=O)c2ccc(C(C)(C)C)cc2)c1,aci04+ami11,-11.844108801348495,23,5,0.7152858580000157,,False,False
+aci20+ami06,amide,Cn1ccnc1C(=O)Nc1ccc(-c2cn[nH]c2)cc1,aci20+ami06,-11.843626202521326,20,4,0.6531881010000689,,False,False
+ary04+bor14,suzuki,COc1cccc(-c2ccnc3[nH]ccc23)c1,ary04+bor14,-11.841934872682561,17,2,0.3960512830001335,,False,False
+aci15+ami14,amide,O=C(Nc1ccncc1)c1cn2ccccc2n1,aci15+ami14,-11.829881491176623,18,3,0.4064207300000362,,False,False
+aci19+ami01,amide,O=C(Nc1nc(-c2ccncc2)cs1)c1cccnc1,aci19+ami01,-11.826271786193939,20,4,0.6125030059999972,,False,False
+aci09+ami11,amide,COc1cccc(CN(C)C(=O)c2ccc(C)cc2)c1,aci09+ami11,-11.825343499884061,20,5,0.676985926000043,,False,False
+aci14+ami18,amide,COc1cccc(CC(=O)NCc2ccccc2OC)c1,aci14+ami18,-11.816005554147829,21,7,0.7936064020000231,,False,False
+aci19+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2cccnc2)c1,aci19+ami02,-11.80901009525548,19,5,0.6459701549999863,,False,False
+aci09+ami15,amide,Cc1ccc(C(=O)N[C@H](CO)c2c(F)cccc2F)cc1,aci09+ami15,-11.807150324958252,21,5,0.5579401560000861,,False,False
+aci20+ami03,amide,Cn1ccnc1C(=O)Nc1ccc2[nH]ncc2c1,aci20+ami03,-11.800382702029157,18,3,0.5385135469998659,,False,False
+aci19+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)c1cccnc1,aci19+ami03,-11.799462377548075,18,3,0.5623773029999484,,False,False
+aci12+ami01,amide,COC(=O)c1ccc(C(=O)Nc2nc(-c3ccncc3)cs2)cc1,aci12+ami01,-11.79491495965873,24,6,0.7235053679999055,,False,False
+ary14+bor12,suzuki,CC(=O)Nc1cccc(-c2cccc(NC(C)=O)c2)c1,ary14+bor12,-11.76633892432833,20,5,0.6255914719999964,,False,False
+aci12+ami12,amide,COC(=O)c1ccc(C(=O)N2Cc3ccccc3C2)cc1,aci12+ami12,-11.750375302353355,21,4,0.36814898900001936,,False,False
+aci20+ami01,amide,Cn1ccnc1C(=O)Nc1nc(-c2ccncc2)cs1,aci20+ami01,-11.741606176545483,20,4,0.6856098949999705,,False,False
+aci03+ami11,amide,COc1cccc(CN(C)C(=O)Cc2ccccc2)c1,aci03+ami11,-11.729699486534125,20,6,0.7381207769999492,,False,False
+aci10+ami08,amide,C[C@@H](NC(=O)c1ccc(F)cc1)c1ccccc1,aci10+ami08,-11.728262187169541,18,4,0.6319834810001339,,False,False
+aci05+ami10,amide,O=C(Nc1ccccc1)c1cnn2ccccc12,aci05+ami10,-11.72432347912301,18,3,0.5132832280000912,,False,False
+ary10+bor14,suzuki,COc1cccc(-c2ncnc3[nH]cc(C)c23)c1,ary10+bor14,-11.721839790568517,18,2,0.39294198199991115,,False,False
+aci07+ami10,amide,COc1ccc(C(=O)Nc2ccccc2)cc1OC,aci07+ami10,-11.719538892762989,19,5,0.6408493430001272,,False,False
+aci16+ami16,amide,Cn1c(C(=O)NC2CCCC2)cc2ccccc21,aci16+ami16,-11.718736535127158,18,3,0.5441076360000352,,False,False
+aci09+ami19,amide,Cc1ccc(C(=O)NCCc2ccccc2)cc1,aci09+ami19,-11.710406490128285,18,5,0.4605475319999641,,False,False
+aci10+ami17,amide,COc1cccc(C(CO)NC(=O)c2ccc(F)cc2)c1,aci10+ami17,-11.701813083740563,21,6,0.7204510629999277,,False,False
+ary09+bor09,suzuki,Cc1c[nH]c2ncnc(-c3ccc4[nH]nc(F)c4c3)c12,ary09+bor09 ary10+bor08,-11.701064667661441,20,1,0.41894210600003134,,True,False
+aci19+ami06,amide,O=C(Nc1ccc(-c2cn[nH]c2)cc1)c1cccnc1,aci19+ami06,-11.696598259446253,20,4,0.656481963999795,,False,False
+aci01+ami09,amide,C[C@@H](NC(=O)c1ccc(N(C)C)cc1)c1ccc(F)cc1,aci01+ami09,-11.69647832886809,21,5,0.6990279260000989,,False,False
+aci19+ami11,amide,COc1cccc(CN(C)C(=O)c2cccnc2)c1,aci19+ami11,-11.693471415021836,19,5,0.6751453819999824,,False,False
+aci14+ami10,amide,COc1cccc(CC(=O)Nc2ccccc2)c1,aci14+ami10,-11.691642486827325,18,5,0.6241864230000829,,False,False
+aci02+ami03,amide,O=C(Nc1ccc2[nH]ncc2c1)c1ccccc1,aci02+ami03,-11.684773499500439,18,3,0.5736778559999038,,False,False
+aci02+ami17,amide,COc1cccc(C(CO)NC(=O)c2ccccc2)c1,aci02+ami17,-11.680965799009115,20,6,0.6971780520000266,,False,False
+ary11+bor09,suzuki,Cc1c[nH]c2ncnc(-c3c[nH]c(=O)c4ccccc34)c12,ary11+bor09,-11.667799387441429,21,1,0.40975131400000464,,True,False
+ary04+bor03,suzuki,c1cc(-c2ccnc3[nH]ccc23)c2cc[nH]c2n1,ary04+bor03,-11.66257977732232,18,1,0.40170600099986586,,False,False
+aci18+ami07,amide,Cc1cncc2ccc(NC(=O)C(c3ccccc3)N(C)C)cc12,aci18+ami07,-11.656261491021652,24,5,0.7280147600001783,,True,False
+aci19+ami04,amide,COc1cccc(CNC(=O)c2cccnc2)c1,aci19+ami04,-11.655668868931496,18,5,0.6974464380000427,,False,False
+ary11+bor03,suzuki,O=c1[nH]cc(-c2ccnc3[nH]ccc23)c2ccccc12,ary11+bor03,-11.654395371442149,20,1,0.2770027229998959,,True,False
+aci04+ami13,amide,CC(C)(C)c1ccc(C(=O)NCc2ccccc2)cc1,aci04+ami13,-11.634357638384557,20,4,0.6004147300000113,,False,False
+ary11+bor04,suzuki,Cc1n[nH]cc1-c1c[nH]c(=O)c2ccccc12,ary11+bor04,-11.626522830656167,17,1,0.4146857180001007,,False,False
+aci09+ami09,amide,Cc1ccc(C(=O)N[C@H](C)c2ccc(F)cc2)cc1,aci09+ami09,-11.620595396926038,19,4,0.4397685050000746,,False,False
+aci12+ami16,amide,COC(=O)c1ccc(C(=O)NC2CCCC2)cc1,aci12+ami16,-11.619681069467596,18,5,0.39196575699997993,,False,False
+aci11+ami15,amide,COc1ccc(C(=O)N[C@H](CO)c2c(F)cccc2F)cc1,aci11+ami15,-11.578957794547165,22,6,0.4413972229999672,,False,False
+ary11+bor07,suzuki,O=c1[nH]cc(-c2ccccc2)c2ccccc12,ary11+bor07,-11.564435811797352,17,1,0.4266972820000774,,False,False
+ary03+bor10,suzuki,O=c1[nH]nc(-c2ccnc(F)c2)c2ccccc12,ary03+bor10,-11.556515703258487,18,1,0.4266100469999401,,False,False
+aci09+ami12,amide,Cc1ccc(C(=O)N2Cc3ccccc3C2)cc1,aci09+ami12,-11.553901483735205,18,2,0.47310214399999495,,False,False
+aci17+ami13,amide,O=C(NCc1ccccc1)c1cnc2ccccn12,aci17+ami13,-11.552862109849094,19,4,0.6123326429999452,,False,False
+aci14+ami02,amide,COc1cccc(CC(=O)N[C@H](C)c2cccc(OC)c2)c1,aci14+ami02,-11.552392701853393,22,7,0.7951907839999421,,False,False
+aci12+ami18,amide,COC(=O)c1ccc(C(=O)NCc2ccccc2OC)cc1,aci12+ami18,-11.551819099658985,22,7,0.46521422599994366,,False,False
+ary06+bor10,suzuki,Fc1cc(-c2ccc3[nH]ncc3c2)ccn1,ary06+bor10 ary12+bor05,-11.546777640936659,16,1,0.4006680669999696,,False,False
+aci13+ami02,amide,COc1cccc([C@@H](C)NC(=O)Cn2cc(C)cn2)c1,aci13+ami02,-11.546280450130924,20,6,0.7213123379999615,,False,False
+ary06+bor14,suzuki,COc1cccc(-c2ccc3[nH]ncc3c2)c1,ary06+bor14,-11.544798124092235,17,2,0.282150768000065,,False,False
+ary07+bor12,suzuki,CC(=O)Nc1cccc(-c2ccc3[nH]nc(C)c3c2)c1,ary07+bor12 ary14+bor06,-11.539678860290937,20,3,0.4621213370000987,,True,False
+ary11+bor10,suzuki,O=c1[nH]cc(-c2ccnc(F)c2)c2ccccc12,ary11+bor10,-11.52232964757308,18,1,0.2798475209999651,,False,False
+aci01+ami13,amide,CN(C)c1ccc(C(=O)NCc2ccccc2)cc1,aci01+ami13,-11.511409095618543,19,5,0.6287343310000324,,False,False
+aci08+ami01,amide,CCCC(=O)Nc1nc(-c2ccncc2)cs1,aci08+ami01,-11.509536802438266,17,5,0.43462343999999575,,False,False
+aci03+ami18,amide,COc1ccccc1CNC(=O)Cc1ccccc1,aci03+ami18,-11.505785675954984,19,6,0.6981551290000425,,False,False
+ary11+bor14,suzuki,COc1cccc(-c2c[nH]c(=O)c3ccccc23)c1,ary11+bor14,-11.49639878825561,19,2,0.37875186600012967,,False,False
+ary02+bor06,suzuki,Cc1n[nH]c2ccc(-c3ccncc3)cc12,ary02+bor06 ary07+bor02,-11.493770788322461,16,1,0.336157127999968,,False,False
+aci01+ami12,amide,CN(C)c1ccc(C(=O)N2Cc3ccccc3C2)cc1,aci01+ami12,-11.484559303735656,20,3,0.4571054739999454,,True,False
+aci14+ami17,amide,COc1cccc(CC(=O)NC(CO)c2cccc(OC)c2)c1,aci14+ami17,-11.48424913428096,23,8,0.846644951999906,,True,False
+ary07+bor10,suzuki,Cc1n[nH]c2ccc(-c3ccnc(F)c3)cc12,ary07+bor10 ary12+bor06,-11.483510832819398,17,1,0.4117363129998921,,False,False
+aci02+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)c1ccccc1,aci02+ami15,-11.477028394832441,20,5,0.6332072069999413,,False,False
+ary07+bor09,suzuki,Cc1n[nH]c2ccc(-c3ncnc4[nH]cc(C)c34)cc12,ary07+bor09 ary10+bor06,-11.460330480045974,20,1,0.353167755999948,,True,False
+aci13+ami18,amide,COc1ccccc1CNC(=O)Cn1cc(C)cn1,aci13+ami18,-11.45918348141439,19,6,0.7012036129999615,,False,False
+aci11+ami06,amide,COc1ccc(C(=O)Nc2ccc(-c3cn[nH]c3)cc2)cc1,aci11+ami06,-11.4451186378689,22,5,0.6195626239998546,,False,False
+aci07+ami11,amide,COc1cccc(CN(C)C(=O)c2ccc(OC)c(OC)c2)c1,aci07+ami11,-11.443593889209856,23,7,0.809893867000028,,True,False
+ary11+bor13,suzuki,O=c1[nH]cc(-c2ccoc2)c2ccccc12,ary11+bor13,-11.439938860623029,16,1,0.300890734999939,,False,False
+aci03+ami06,amide,O=C(Cc1ccccc1)Nc1ccc(-c2cn[nH]c2)cc1,aci03+ami06,-11.436041466378155,21,5,0.671536500000002,,False,False
+aci11+ami13,amide,COc1ccc(C(=O)NCc2ccccc2)cc1,aci11+ami13,-11.427396645249212,18,5,0.3845782460000464,,False,False
+aci05+ami13,amide,O=C(NCc1ccccc1)c1cnn2ccccc12,aci05+ami13,-11.423795374443324,19,4,0.6385881270000482,,False,False
+ary08+bor12,suzuki,CC(=O)Nc1cccc(-c2ccccc2)c1,ary08+bor12 ary14+bor07,-11.422672499700955,16,3,0.5266992900001242,,False,False
+aci04+ami04,amide,COc1cccc(CNC(=O)c2ccc(C(C)(C)C)cc2)c1,aci04+ami04,-11.418742223472455,22,5,0.6806818210000074,,False,False
+ary07+bor14,suzuki,COc1cccc(-c2ccc3[nH]nc(C)c3c2)c1,ary07+bor14,-11.412729207736808,18,2,0.2812325620000138,,False,False
+aci05+ami14,amide,O=C(Nc1ccncc1)c1cnn2ccccc12,aci05+ami14,-11.397360320922264,18,3,0.5121341149999807,,False,False
+aci20+ami09,amide,C[C@@H](NC(=O)c1nccn1C)c1ccc(F)cc1,aci20+ami09,-11.392762998284562,18,4,0.644085713000095,,False,False
+aci13+ami08,amide,Cc1cnn(CC(=O)N[C@H](C)c2ccccc2)c1,aci13+ami08,-11.38436984693416,18,5,0.5142063920000055,,False,False
+aci18+ami04,amide,COc1cccc(CNC(=O)C(c2ccccc2)N(C)C)c1,aci18+ami04,-11.381610444805876,22,7,0.8269440530000338,,False,False
+aci07+ami14,amide,COc1ccc(C(=O)Nc2ccncc2)cc1OC,aci07+ami14,-11.380167361499984,19,5,0.4640090319999217,,False,False
+aci10+ami19,amide,O=C(NCCc1ccccc1)c1ccc(F)cc1,aci10+ami19,-11.374072073820534,18,5,0.6709567079999488,,False,False
+aci13+ami03,amide,Cc1cnn(CC(=O)Nc2ccc3[nH]ncc3c2)c1,aci13+ami03,-11.368192139139953,19,4,0.6162764499999867,,False,False
+aci02+ami04,amide,COc1cccc(CNC(=O)c2ccccc2)c1,aci02+ami04,-11.362020436648521,18,5,0.7030630380002094,,False,False
+ary11+bor02,suzuki,O=c1[nH]cc(-c2ccncc2)c2ccccc12,ary11+bor02,-11.360533001724097,17,1,0.2910880140000245,,False,False
+aci19+ami09,amide,C[C@@H](NC(=O)c1cccnc1)c1ccc(F)cc1,aci19+ami09,-11.358124431387614,18,4,0.48644608299991887,,False,False
+ary07+bor07,suzuki,Cc1n[nH]c2ccc(-c3ccccc3)cc12,ary07+bor07 ary08+bor06,-11.350781064769954,16,1,0.3951938519999203,,False,False
+aci04+ami08,amide,C[C@@H](NC(=O)c1ccc(C(C)(C)C)cc1)c1ccccc1,aci04+ami08,-11.340754463213207,21,4,0.6534096380000847,,False,False
+ary02+bor08,suzuki,Fc1n[nH]c2ccc(-c3ccncc3)cc12,ary02+bor08 ary09+bor02,-11.339702475410569,16,1,0.42056124999999156,,False,False
+aci01+ami04,amide,COc1cccc(CNC(=O)c2ccc(N(C)C)cc2)c1,aci01+ami04,-11.338945671076413,21,6,0.7545921979999548,,False,False
+aci08+ami06,amide,CCCC(=O)Nc1ccc(-c2cn[nH]c2)cc1,aci08+ami06,-11.320408702006212,17,5,0.3765731500000129,,False,False
+ary10+bor10,suzuki,Cc1c[nH]c2ncnc(-c3ccnc(F)c3)c12,ary10+bor10 ary12+bor09,-11.294356400251464,17,1,0.4134532239997952,,False,False
+aci18+ami19,amide,CN(C)C(C(=O)NCCc1ccccc1)c1ccccc1,aci18+ami19,-11.293533586781436,21,7,0.47780921599996873,,False,False
+aci11+ami14,amide,COc1ccc(C(=O)Nc2ccncc2)cc1,aci11+ami14,-11.279392014285271,17,4,0.49233322099985344,,False,False
+ary02+bor09,suzuki,Cc1c[nH]c2ncnc(-c3ccncc3)c12,ary02+bor09 ary10+bor02,-11.275591062192452,16,1,0.39075979899985214,,False,False
+ary12+bor12,suzuki,CC(=O)Nc1cccc(-c2ccnc(F)c2)c1,ary12+bor12 ary14+bor10,-11.2733788803391,17,3,0.5042599369999152,,False,False
+aci09+ami08,amide,Cc1ccc(C(=O)N[C@H](C)c2ccccc2)cc1,aci09+ami08,-11.273352731764014,18,4,0.4031120639999699,,False,False
+aci10+ami12,amide,O=C(c1ccc(F)cc1)N1Cc2ccccc2C1,aci10+ami12,-11.268677370212123,18,2,0.5031079949999366,,False,False
+ary03+bor04,suzuki,Cc1n[nH]cc1-c1n[nH]c(=O)c2ccccc12,ary03+bor04,-11.261722506719703,17,1,0.40388670300012564,,False,False
+aci12+ami09,amide,COC(=O)c1ccc(C(=O)N[C@H](C)c2ccc(F)cc2)cc1,aci12+ami09,-11.257170453355888,22,6,0.43486267399998724,,False,False
+aci12+ami14,amide,COC(=O)c1ccc(C(=O)Nc2ccncc2)cc1,aci12+ami14,-11.251394976659208,19,5,0.6175159240001449,,False,False
+aci07+ami13,amide,COc1ccc(C(=O)NCc2ccccc2)cc1OC,aci07+ami13,-11.248735043936309,20,6,0.40988715599996794,,False,False
+ary04+bor10,suzuki,Fc1cc(-c2ccnc3[nH]ccc23)ccn1,ary04+bor10 ary12+bor03,-11.24371228177904,16,1,0.3966325540000071,,False,False
+aci18+ami18,amide,COc1ccccc1CNC(=O)C(c1ccccc1)N(C)C,aci18+ami18,-11.242011248863781,22,7,0.8166410920000544,,False,False
+aci02+ami18,amide,COc1ccccc1CNC(=O)c1ccccc1,aci02+ami18,-11.241590545714647,18,5,0.6348164920000272,,False,False
+ary03+bor03,suzuki,O=c1[nH]nc(-c2ccnc3[nH]ccc23)c2ccccc12,ary03+bor03,-11.238175176886747,20,1,0.4305027909999808,,True,False
+aci10+ami18,amide,COc1ccccc1CNC(=O)c1ccc(F)cc1,aci10+ami18,-11.230772133545626,19,5,0.663218512999947,,False,False
+aci03+ami03,amide,O=C(Cc1ccccc1)Nc1ccc2[nH]ncc2c1,aci03+ami03,-11.230127680488865,19,4,0.5838081269998838,,False,False
+ary02+bor05,suzuki,c1cc(-c2ccc3[nH]ncc3c2)ccn1,ary02+bor05 ary06+bor02,-11.227295364965753,15,1,0.3051370850000694,,False,False
+aci20+ami11,amide,COc1cccc(CN(C)C(=O)c2nccn2C)c1,aci20+ami11,-11.221680442064992,19,5,0.689385343999902,,False,False
+aci12+ami17,amide,COC(=O)c1ccc(C(=O)NC(CO)c2cccc(OC)c2)cc1,aci12+ami17,-11.221189246424771,24,8,0.5054221609998422,,False,False
+aci02+ami07,amide,Cc1cncc2ccc(NC(=O)c3ccccc3)cc12,aci02+ami07,-11.201274457432897,20,3,0.5695988729999044,,False,False
+ary03+bor07,suzuki,O=c1[nH]nc(-c2ccccc2)c2ccccc12,ary03+bor07,-11.20084531122942,17,1,0.3996026410000013,,False,False
+ary10+bor11,suzuki,Cc1c[nH]c2ncnc(-c3ccncn3)c12,ary10+bor11 ary13+bor09,-11.192553339962988,16,1,0.40856536600017535,,False,False
+aci02+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2ccccc2)c1,aci02+ami02,-11.12964638653142,19,5,0.6469317849998788,,False,False
+aci14+ami16,amide,COc1cccc(CC(=O)NC2CCCC2)c1,aci14+ami16,-11.124770915936606,17,5,0.6769825139999739,,False,False
+ary12+bor14,suzuki,COc1cccc(-c2ccnc(F)c2)c1,ary12+bor14,-11.113418505881736,15,2,0.4796634660001473,,False,False
+aci13+ami04,amide,COc1cccc(CNC(=O)Cn2cc(C)cn2)c1,aci13+ami04,-11.107211440237053,19,6,0.7046509699998751,,False,False
+ary08+bor08,suzuki,Fc1n[nH]c2ccc(-c3ccccc3)cc12,ary08+bor08 ary09+bor07,-11.10239435591301,16,1,0.3989873150001131,,False,False
+aci01+ami11,amide,COc1cccc(CN(C)C(=O)c2ccc(N(C)C)cc2)c1,aci01+ami11,-11.10236696369236,22,6,0.764797789999875,,True,False
+ary11+bor11,suzuki,O=c1[nH]cc(-c2ccncn2)c2ccccc12,ary11+bor11,-11.096562641885464,17,1,0.34761157100001583,,False,False
+aci11+ami12,amide,COc1ccc(C(=O)N2Cc3ccccc3C2)cc1,aci11+ami12,-11.090681288565001,19,3,0.5227245159999256,,False,False
+aci04+ami10,amide,CC(C)(C)c1ccc(C(=O)Nc2ccccc2)cc1,aci04+ami10,-11.090438080534664,19,3,0.5423367169998983,,False,False
+aci01+ami14,amide,CN(C)c1ccc(C(=O)Nc2ccncc2)cc1,aci01+ami14,-11.07543086637436,18,4,0.5672933210000792,,False,False
+ary03+bor11,suzuki,O=c1[nH]nc(-c2ccncn2)c2ccccc12,ary03+bor11,-11.054829039592894,17,1,0.421442862000049,,False,False
+aci19+ami17,amide,COc1cccc(C(CO)NC(=O)c2cccnc2)c1,aci19+ami17,-11.052290045744403,20,6,0.6963191969998661,,False,False
+aci11+ami10,amide,COc1ccc(C(=O)Nc2ccccc2)cc1,aci11+ami10,-11.050723414401354,17,4,0.5490891450001527,,False,False
+ary01+bor06,suzuki,Cc1n[nH]c2ccc(-c3cn[nH]c3)cc12,ary01+bor06 ary07+bor01,-11.04873861475924,15,1,0.41285807700000987,,False,False
+aci06+ami16,amide,O=C(NC1CCCC1)C1COc2ccccc2O1,aci06+ami16,-11.048644405873496,18,3,0.5609576629999538,,False,False
+aci02+ami09,amide,C[C@@H](NC(=O)c1ccccc1)c1ccc(F)cc1,aci02+ami09,-11.04006103304288,18,4,0.6387825920000978,,False,False
+aci20+ami05,amide,Cn1ccnc1C(=O)Nc1ccc2cnccc2c1,aci20+ami05,-11.033789476632792,19,3,0.5645789099999092,,False,False
+aci12+ami10,amide,COC(=O)c1ccc(C(=O)Nc2ccccc2)cc1,aci12+ami10,-11.028188834695014,19,5,0.6189479649999612,,False,False
+aci13+ami19,amide,Cc1cnn(CC(=O)NCCc2ccccc2)c1,aci13+ami19,-11.01686525090596,18,6,0.5483054739997897,,False,False
+aci17+ami10,amide,O=C(Nc1ccccc1)c1cnc2ccccn12,aci17+ami10,-11.0163532353891,18,3,0.5404550830000971,,False,False
+aci11+ami02,amide,COc1ccc(C(=O)N[C@H](C)c2cccc(OC)c2)cc1,aci11+ami02,-11.012879808252166,21,6,0.43846146199985014,,False,False
+aci04+ami09,amide,C[C@@H](NC(=O)c1ccc(C(C)(C)C)cc1)c1ccc(F)cc1,aci04+ami09,-11.005069965638851,22,4,0.6608879759999127,,False,False
+aci19+ami08,amide,C[C@@H](NC(=O)c1cccnc1)c1ccccc1,aci19+ami08,-10.995253835559827,17,4,0.4552205409997896,,False,False
+aci02+ami12,amide,O=C(c1ccccc1)N1Cc2ccccc2C1,aci02+ami12,-10.995253562898993,17,2,0.46248797500015826,,False,False
+ary03+bor02,suzuki,O=c1[nH]nc(-c2ccncc2)c2ccccc12,ary03+bor02,-10.99457945106974,17,1,0.4127308090000952,,False,False
+aci09+ami10,amide,Cc1ccc(C(=O)Nc2ccccc2)cc1,aci09+ami10,-10.99398068096962,16,3,0.5378148980000788,,False,False
+ary01+bor05,suzuki,c1cc2[nH]ncc2cc1-c1cn[nH]c1,ary01+bor05 ary06+bor01,-10.964871780840712,14,1,0.3949846399998478,,False,False
+ary09+bor11,suzuki,Fc1n[nH]c2ccc(-c3ccncn3)cc12,ary09+bor11 ary13+bor08,-10.962021621505862,16,1,0.39816926699995747,,False,False
+aci02+ami19,amide,O=C(NCCc1ccccc1)c1ccccc1,aci02+ami19,-10.94161165523935,17,5,0.6630221580001034,,False,False
+aci09+ami13,amide,Cc1ccc(C(=O)NCc2ccccc2)cc1,aci09+ami13,-10.936509197532141,17,4,0.4826886000000741,,False,False
+aci16+ami15,amide,Cn1c(C(=O)N[C@H](CO)c2c(F)cccc2F)cc2ccccc21,aci16+ami15,-10.917352386597424,24,5,0.6269973009998466,,True,False
+aci15+ami10,amide,O=C(Nc1ccccc1)c1cn2ccccc2n1,aci15+ami10,-10.915845367918733,18,3,0.5454601149999689,,False,False
+aci19+ami12,amide,O=C(c1cccnc1)N1Cc2ccccc2C1,aci19+ami12,-10.903952172547692,17,2,0.4706074210000679,,False,False
+aci02+ami13,amide,O=C(NCc1ccccc1)c1ccccc1,aci02+ami13,-10.903446989067936,16,4,0.6041650709998976,,False,False
+aci03+ami13,amide,O=C(Cc1ccccc1)NCc1ccccc1,aci03+ami13,-10.90204000622318,17,5,0.6505017500001031,,False,False
+aci09+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2ccc(C)cc2)c1,aci09+ami02,-10.88984734287374,20,5,0.6928031449999708,,False,False
+aci18+ami02,amide,COc1cccc([C@@H](C)NC(=O)C(c2ccccc2)N(C)C)c1,aci18+ami02,-10.888174473903842,23,7,0.8559815190001245,,False,False
+aci03+ami10,amide,O=C(Cc1ccccc1)Nc1ccccc1,aci03+ami10,-10.875159153993208,16,4,0.4592950290000317,,False,False
+aci18+ami09,amide,C[C@@H](NC(=O)C(c1ccccc1)N(C)C)c1ccc(F)cc1,aci18+ami09,-10.871186915221045,22,6,0.7469959710001604,,False,False
+aci03+ami02,amide,COc1cccc([C@@H](C)NC(=O)Cc2ccccc2)c1,aci03+ami02,-10.866567758983965,20,6,0.7438852140001018,,False,False
+aci19+ami19,amide,O=C(NCCc1ccccc1)c1cccnc1,aci19+ami19,-10.856832253210086,17,5,0.6585196339999584,,False,False
+aci10+ami10,amide,O=C(Nc1ccccc1)c1ccc(F)cc1,aci10+ami10,-10.842545187954315,16,3,0.5259358710000015,,False,False
+aci17+ami14,amide,O=C(Nc1ccncc1)c1cnc2ccccn12,aci17+ami14,-10.840703288925548,18,3,0.38845011400007934,,False,False
+ary03+bor14,suzuki,COc1cccc(-c2n[nH]c(=O)c3ccccc23)c1,ary03+bor14,-10.830774772716325,19,2,0.410443068999939,,False,False
+aci13+ami11,amide,COc1cccc(CN(C)C(=O)Cn2cc(C)cn2)c1,aci13+ami11,-10.830206058110338,20,6,0.7390672889998768,,False,False
+aci08+ami05,amide,CCCC(=O)Nc1ccc2cnccc2c1,aci08+ami05,-10.820031956107906,16,4,0.3696067599998969,,False,False
+aci19+ami15,amide,O=C(N[C@H](CO)c1c(F)cccc1F)c1cccnc1,aci19+ami15,-10.814895236665143,20,5,0.5903741780000473,,False,False
+aci01+ami19,amide,CN(C)c1ccc(C(=O)NCCc2ccccc2)cc1,aci01+ami19,-10.813226539110122,20,6,0.6798206099999788,,False,False
+ary05+bor08,suzuki,Cc1n[nH]cc1-c1ccc2[nH]nc(F)c2c1,ary05+bor08 ary09+bor04,-10.81313543049694,16,1,0.395457105000105,,False,False
+ary07+bor11,suzuki,Cc1n[nH]c2ccc(-c3ccncn3)cc12,ary07+bor11 ary13+bor06,-10.801423047492591,16,1,0.37357413699987774,,False,False
+ary11+bor01,suzuki,O=c1[nH]cc(-c2cn[nH]c2)c2ccccc12,ary11+bor01,-10.782238904072075,16,1,0.3567182059998686,,False,False
+ary07+bor13,suzuki,Cc1n[nH]c2ccc(-c3ccoc3)cc12,ary07+bor13,-10.774788440451136,15,1,0.4017102039999827,,False,False
+ary04+bor07,suzuki,c1ccc(-c2ccnc3[nH]ccc23)cc1,ary04+bor07 ary08+bor03,-10.76236501377261,15,1,0.3314212759999009,,False,False
+ary02+bor03,suzuki,c1cc(-c2ccnc3[nH]ccc23)ccn1,ary02+bor03 ary04+bor02,-10.759379230527811,15,1,0.3968941719999748,,False,False
+aci08+ami17,amide,CCCC(=O)NC(CO)c1cccc(OC)c1,aci08+ami17,-10.75521627995019,17,7,0.6531675910000558,,False,False
+aci08+ami03,amide,CCCC(=O)Nc1ccc2[nH]ncc2c1,aci08+ami03,-10.754749677972146,15,4,0.34980818400003955,,False,False
+aci16+ami04,amide,COc1cccc(CNC(=O)c2cc3ccccc3n2C)c1,aci16+ami04,-10.743799145501777,22,5,0.6654620829999658,,False,False
+aci13+ami15,amide,Cc1cnn(CC(=O)N[C@H](CO)c2c(F)cccc2F)c1,aci13+ami15,-10.735877688199489,21,6,0.7545992539999133,,False,False
+ary06+bor07,suzuki,c1ccc(-c2ccc3[nH]ncc3c2)cc1,ary06+bor07 ary08+bor05,-10.717019799680523,15,1,0.38453929499996775,,False,False
+aci03+ami08,amide,C[C@@H](NC(=O)Cc1ccccc1)c1ccccc1,aci03+ami08,-10.700573455435977,18,5,0.5036034510001173,,False,False
+aci06+ami13,amide,O=C(NCc1ccccc1)C1COc2ccccc2O1,aci06+ami13,-10.695364124182523,20,4,0.6265231280001444,,False,False
+aci20+ami08,amide,C[C@@H](NC(=O)c1nccn1C)c1ccccc1,aci20+ami08,-10.683451048533101,17,4,0.6160651989998769,,False,False
+aci05+ami16,amide,O=C(NC1CCCC1)c1cnn2ccccc12,aci05+ami16,-10.655150162665024,17,3,0.5820492360001026,,False,False
+aci02+ami08,amide,C[C@@H](NC(=O)c1ccccc1)c1ccccc1,aci02+ami08,-10.650064539336846,17,4,0.6225879789999453,,False,False
+aci20+ami18,amide,COc1ccccc1CNC(=O)c1nccn1C,aci20+ami18,-10.643770783413677,18,5,0.6941439859999718,,False,False
+aci13+ami06,amide,Cc1cnn(CC(=O)Nc2ccc(-c3cn[nH]c3)cc2)c1,aci13+ami06,-10.623795052253058,21,5,0.6797897260000809,,False,False
+aci09+ami17,amide,COc1cccc(C(CO)NC(=O)c2ccc(C)cc2)c1,aci09+ami17,-10.615978873422751,21,6,0.7190637720000268,,False,False
+aci12+ami13,amide,COC(=O)c1ccc(C(=O)NCc2ccccc2)cc1,aci12+ami13,-10.614302390383733,20,6,0.4212634230000276,,False,False
+aci08+ami15,amide,CCCC(=O)N[C@H](CO)c1c(F)cccc1F,aci08+ami15,-10.602158147389757,17,6,0.6688727410000865,,False,False
+ary14+bor13,suzuki,CC(=O)Nc1cccc(-c2ccoc2)c1,ary14+bor13,-10.598520757381278,15,3,0.48217301999989104,,False,False
+aci04+ami16,amide,CC(C)(C)c1ccc(C(=O)NC2CCCC2)cc1,aci04+ami16,-10.590156917112063,18,3,0.5314240979998885,,False,False
+ary03+bor09,suzuki,Cc1c[nH]c2ncnc(-c3n[nH]c(=O)c4ccccc34)c12,ary03+bor09,-10.576611267205221,21,1,0.421052077000013,,True,False
+ary06+bor09,suzuki,Cc1c[nH]c2ncnc(-c3ccc4[nH]ncc4c3)c12,ary06+bor09 ary10+bor05,-10.56889253628334,19,1,0.42846726399989166,,True,False
+ary03+bor01,suzuki,O=c1[nH]nc(-c2cn[nH]c2)c2ccccc12,ary03+bor01,-10.565700712616689,16,1,0.4088418379999439,,False,False
+ary08+bor09,suzuki,Cc1c[nH]c2ncnc(-c3ccccc3)c12,ary08+bor09 ary10+bor07,-10.56091321850919,16,1,0.4174750510001104,,False,False
+ary01+bor09,suzuki,Cc1c[nH]c2ncnc(-c3cn[nH]c3)c12,ary01+bor09 ary10+bor01,-10.553312459839903,15,1,0.42535082499989585,,False,False
+ary04+bor04,suzuki,Cc1n[nH]cc1-c1ccnc2[nH]ccc12,ary04+bor04 ary05+bor03,-10.54162866354895,15,1,0.4132184570000845,,False,False
+aci20+ami15,amide,Cn1ccnc1C(=O)N[C@H](CO)c1c(F)cccc1F,aci20+ami15,-10.528385289724316,20,5,0.6863179959998433,,False,False
+aci10+ami13,amide,O=C(NCc1ccccc1)c1ccc(F)cc1,aci10+ami13,-10.515595913868548,17,4,0.6011770049999541,,False,False
+aci19+ami10,amide,O=C(Nc1ccccc1)c1cccnc1,aci19+ami10,-10.515059835308211,15,3,0.5136609389999194,,False,False
+aci18+ami10,amide,CN(C)C(C(=O)Nc1ccccc1)c1ccccc1,aci18+ami10,-10.514447717173312,19,5,0.5636849129998609,,False,False
+ary05+bor05,suzuki,Cc1n[nH]cc1-c1ccc2[nH]ncc2c1,ary05+bor05 ary06+bor04,-10.513824204827616,15,1,0.40774790399996164,,False,False
+ary06+bor13,suzuki,c1cc(-c2ccc3[nH]ncc3c2)co1,ary06+bor13,-10.51174713049042,14,1,0.2556946939998852,,False,False
+aci20+ami17,amide,COc1cccc(C(CO)NC(=O)c2nccn2C)c1,aci20+ami17,-10.509384689963744,20,6,0.7236389160000272,,False,False
+ary10+bor13,suzuki,Cc1c[nH]c2ncnc(-c3ccoc3)c12,ary10+bor13,-10.477112428994532,15,1,0.40995510900006593,,False,False
+aci06+ami19,amide,O=C(NCCc1ccccc1)C1COc2ccccc2O1,aci06+ami19,-10.477067787521483,21,5,0.6886704170001394,,False,False
+ary10+bor09,suzuki,Cc1c[nH]c2ncnc(-c3ncnc4[nH]cc(C)c34)c12,ary10+bor09,-10.465898655405423,20,1,0.42467527000007976,,True,False
+ary06+bor11,suzuki,c1cc(-c2ccc3[nH]ncc3c2)ncn1,ary06+bor11 ary13+bor05,-10.442056276527584,15,1,0.34882270499997503,,False,False
+ary01+bor03,suzuki,c1cc(-c2cn[nH]c2)c2cc[nH]c2n1,ary01+bor03 ary04+bor01,-10.434904652744043,14,1,0.39818043199989006,,False,False
+ary01+bor12,suzuki,CC(=O)Nc1cccc(-c2cn[nH]c2)c1,ary01+bor12 ary14+bor01,-10.429088794559062,15,3,0.48370049699997253,,False,False
+aci13+ami17,amide,COc1cccc(C(CO)NC(=O)Cn2cc(C)cn2)c1,aci13+ami17,-10.424641147970261,21,7,0.823810554000147,,False,False
+ary05+bor09,suzuki,Cc1n[nH]cc1-c1ncnc2[nH]cc(C)c12,ary05+bor09 ary10+bor04,-10.418420400613009,16,1,0.4215557640000043,,False,False
+aci03+ami04,amide,COc1cccc(CNC(=O)Cc2ccccc2)c1,aci03+ami04,-10.41462486056671,19,6,0.6945276430001286,,False,False
+ary01+bor08,suzuki,Fc1n[nH]c2ccc(-c3cn[nH]c3)cc12,ary01+bor08 ary09+bor01,-10.407705840794469,15,1,0.39592014499999095,,False,False
+aci18+ami13,amide,CN(C)C(C(=O)NCc1ccccc1)c1ccccc1,aci18+ami13,-10.392923601464872,20,6,0.4158328490000258,,False,False
+ary08+bor14,suzuki,COc1cccc(-c2ccccc2)c1,ary08+bor14,-10.384289830861986,14,2,0.33145211900000504,,False,False
+aci20+ami19,amide,Cn1ccnc1C(=O)NCCc1ccccc1,aci20+ami19,-10.36756355880148,17,5,0.6650988839999172,,False,False
+aci11+ami11,amide,COc1ccc(C(=O)N(C)Cc2cccc(OC)c2)cc1,aci11+ami11,-10.346842502460742,21,6,0.6781895799999802,,False,False
+aci02+ami14,amide,O=C(Nc1ccncc1)c1ccccc1,aci02+ami14,-10.332305442386012,15,3,0.5162806339999406,,False,False
+ary05+bor06,suzuki,Cc1n[nH]cc1-c1ccc2[nH]nc(C)c2c1,ary05+bor06 ary07+bor04,-10.320954532241787,16,1,0.39928030300006867,,False,False
+aci14+ami14,amide,COc1cccc(CC(=O)Nc2ccncc2)c1,aci14+ami14,-10.318085760650142,18,5,0.6407331640000393,,False,False
+aci16+ami14,amide,Cn1c(C(=O)Nc2ccncc2)cc2ccccc21,aci16+ami14,-10.30451172883686,19,3,0.5388380250001319,,False,False
+aci20+ami04,amide,COc1cccc(CNC(=O)c2nccn2C)c1,aci20+ami04,-10.294236819297938,18,5,0.6745692049998979,,False,False
+ary08+bor10,suzuki,Fc1cc(-c2ccccc2)ccn1,ary08+bor10 ary12+bor07,-10.286830611242388,13,1,0.4157355140000618,,False,False
+aci13+ami13,amide,Cc1cnn(CC(=O)NCc2ccccc2)c1,aci13+ami13,-10.272806946703403,17,5,0.4946450059999279,,False,False
+aci19+ami18,amide,COc1ccccc1CNC(=O)c1cccnc1,aci19+ami18,-10.269899760360913,18,5,0.6570377680000092,,False,False
+aci19+ami13,amide,O=C(NCc1ccccc1)c1cccnc1,aci19+ami13,-10.250275838914357,16,4,0.5861840810000558,,False,False
+ary02+bor12,suzuki,CC(=O)Nc1cccc(-c2ccncc2)c1,ary02+bor12 ary14+bor02,-10.19808440057274,16,3,0.49673593900001833,,False,False
+ary04+bor09,suzuki,Cc1c[nH]c2ncnc(-c3ccnc4[nH]ccc34)c12,ary04+bor09 ary10+bor03,-10.186090825752194,19,1,0.4195637519999309,,True,False
+ary12+bor10,suzuki,Fc1cc(-c2ccnc(F)c2)ccn1,ary12+bor10,-10.173548615001474,14,1,0.419810482999992,,False,False
+ary13+bor12,suzuki,CC(=O)Nc1cccc(-c2ccncn2)c1,ary13+bor12 ary14+bor11,-10.164849621055518,16,3,0.4960501079999631,,False,False
+ary05+bor14,suzuki,COc1cccc(-c2c[nH]nc2C)c1,ary05+bor14,-10.162488621399554,14,2,0.3783921599999758,,False,False
+aci11+ami16,amide,COc1ccc(C(=O)NC2CCCC2)cc1,aci11+ami16,-10.152493683067375,16,4,0.5248717169999964,,False,False
+aci03+ami14,amide,O=C(Cc1ccccc1)Nc1ccncc1,aci03+ami14,-10.152076164642162,16,4,0.6002084449999074,,False,False
+aci02+ami11,amide,COc1cccc(CN(C)C(=O)c2ccccc2)c1,aci02+ami11,-10.12647990676296,19,5,0.6648872900000242,,False,False
+ary14+bor14,suzuki,COc1cccc(-c2cccc(NC(C)=O)c2)c1,ary14+bor14,-10.121773970151516,18,4,0.3673645280000528,,False,False
+aci10+ami14,amide,O=C(Nc1ccncc1)c1ccc(F)cc1,aci10+ami14,-10.118227162161196,16,3,0.5221554529998684,,False,False
+aci15+ami16,amide,O=C(NC1CCCC1)c1cn2ccccc2n1,aci15+ami16,-10.116537499193095,17,3,0.5461274340000273,,False,False
+aci20+ami02,amide,COc1cccc([C@@H](C)NC(=O)c2nccn2C)c1,aci20+ami02,-10.10769700326705,19,5,0.640758384000037,,False,False
+aci17+ami16,amide,O=C(NC1CCCC1)c1cnc2ccccn12,aci17+ami16,-10.10330137767489,17,3,0.5457777500000702,,False,False
+aci02+ami10,amide,O=C(Nc1ccccc1)c1ccccc1,aci02+ami10,-10.088430114780161,15,3,0.5195534689999022,,False,False
+aci13+ami09,amide,Cc1cnn(CC(=O)N[C@H](C)c2ccc(F)cc2)c1,aci13+ami09,-10.076848022368964,19,5,0.5434082400001898,,False,False
+aci08+ami12,amide,CCCC(=O)N1Cc2ccccc2C1,aci08+ami12,-10.0743359503476,14,3,0.39865468800007875,,False,False
+ary03+bor13,suzuki,O=c1[nH]nc(-c2ccoc2)c2ccccc12,ary03+bor13,-10.062099133608516,16,1,0.40065359599998374,,False,False
+aci09+ami14,amide,Cc1ccc(C(=O)Nc2ccncc2)cc1,aci09+ami14,-10.046403134488111,16,3,0.5338905450000766,,False,False
+aci19+ami14,amide,O=C(Nc1ccncc1)c1cccnc1,aci19+ami14,-10.03406760970289,15,3,0.5009733110000525,,False,False
+ary04+bor11,suzuki,c1cc(-c2ccnc3[nH]ccc23)ncn1,ary04+bor11 ary13+bor03,-10.033261176606915,15,1,0.39177714700008437,,False,False
+aci02+ami16,amide,O=C(NC1CCCC1)c1ccccc1,aci02+ami16,-10.027715261676391,14,3,0.5457445469999129,,False,False
+aci18+ami14,amide,CN(C)C(C(=O)Nc1ccncc1)c1ccccc1,aci18+ami14,-10.025419000353931,19,5,0.6007313400000385,,False,False
+aci08+ami07,amide,CCCC(=O)Nc1ccc2cncc(C)c2c1,aci08+ami07,-9.98455500887636,17,4,0.33910292499990646,,False,False
+ary04+bor13,suzuki,c1cc(-c2ccoc2)c2cc[nH]c2n1,ary04+bor13,-9.977462400622773,14,1,0.4036085010000079,,False,False
+aci20+ami13,amide,Cn1ccnc1C(=O)NCc1ccccc1,aci20+ami13,-9.918805941650618,16,4,0.5902109010000913,,False,False
+aci20+ami10,amide,Cn1ccnc1C(=O)Nc1ccccc1,aci20+ami10,-9.918496637050776,15,3,0.5404546839999966,,False,False
+aci08+ami02,amide,CCCC(=O)N[C@H](C)c1cccc(OC)c1,aci08+ami02,-9.877169964702219,16,6,0.6511409479999202,,False,False
+aci13+ami10,amide,Cc1cnn(CC(=O)Nc2ccccc2)c1,aci13+ami10,-9.869784454765288,16,4,0.6024836269998559,,False,False
+ary02+bor10,suzuki,Fc1cc(-c2ccncc2)ccn1,ary02+bor10 ary12+bor02,-9.837704696360195,13,1,0.3767099110000345,,False,False
+aci08+ami11,amide,CCCC(=O)N(C)Cc1cccc(OC)c1,aci08+ami11,-9.825920444437998,16,6,0.6528091539998968,,False,False
+ary01+bor14,suzuki,COc1cccc(-c2cn[nH]c2)c1,ary01+bor14,-9.823294106156439,13,2,0.40700011199987784,,False,False
+aci18+ami01,amide,CN(C)C(C(=O)Nc1nc(-c2ccncc2)cs1)c1ccccc1,aci18+ami01,-9.811318403072725,24,6,0.715873338999927,,False,False
+ary02+bor14,suzuki,COc1cccc(-c2ccncc2)c1,ary02+bor14,-9.80187109610145,14,2,0.37775960899989514,,False,False
+aci13+ami14,amide,Cc1cnn(CC(=O)Nc2ccncc2)c1,aci13+ami14,-9.78980350439736,16,4,0.5957265389999975,,False,False
+ary02+bor07,suzuki,c1ccc(-c2ccncc2)cc1,ary02+bor07 ary08+bor02,-9.7662350652674,12,1,0.24894164000011187,,False,False
+aci01+ami16,amide,CN(C)c1ccc(C(=O)NC2CCCC2)cc1,aci01+ami16,-9.700481716863875,17,4,0.5029243369999676,,False,False
+ary13+bor14,suzuki,COc1cccc(-c2ccncn2)c1,ary13+bor14,-9.651176445114684,14,2,0.3851057199999559,,False,False
+aci08+ami19,amide,CCCC(=O)NCCc1ccccc1,aci08+ami19,-9.649480324980747,14,6,0.589734880000151,,False,False
+ary05+bor10,suzuki,Cc1n[nH]cc1-c1ccnc(F)c1,ary05+bor10 ary12+bor04,-9.631783677430823,13,1,0.39571264999995037,,False,False
+ary01+bor10,suzuki,Fc1cc(-c2cn[nH]c2)ccn1,ary01+bor10 ary12+bor01,-9.613658954115618,12,1,0.377058629999965,,False,False
+aci08+ami09,amide,CCCC(=O)N[C@H](C)c1ccc(F)cc1,aci08+ami09,-9.602064411404134,15,5,0.5842864649998774,,False,False
+aci03+ami16,amide,O=C(Cc1ccccc1)NC1CCCC1,aci03+ami16,-9.598489312887345,15,4,0.6079766450000079,,False,False
+aci19+ami16,amide,O=C(NC1CCCC1)c1cccnc1,aci19+ami16,-9.595862309412603,14,3,0.5749415779998799,,False,False
+aci09+ami16,amide,Cc1ccc(C(=O)NC2CCCC2)cc1,aci09+ami16,-9.595063393259693,15,3,0.5574032299998635,,False,False
+ary12+bor11,suzuki,Fc1cc(-c2ccncn2)ccn1,ary12+bor11 ary13+bor10,-9.537200090254357,13,1,0.3921604140000454,,False,False
+aci08+ami13,amide,CCCC(=O)NCc1ccccc1,aci08+ami13,-9.46364734254878,13,5,0.6623836159999428,,False,False
+ary08+bor07,suzuki,c1ccc(-c2ccccc2)cc1,ary08+bor07,-9.428462324398552,12,1,0.39396737200013376,,False,False
+aci18+ami11,amide,COc1cccc(CN(C)C(=O)C(c2ccccc2)N(C)C)c1,aci18+ami11,-9.378884045347707,23,7,0.7878536030000305,,True,False
+aci18+ami08,amide,C[C@@H](NC(=O)C(c1ccccc1)N(C)C)c1ccccc1,aci18+ami08,-9.364053497469419,21,6,0.6327511859999504,,False,False
+aci08+ami18,amide,CCCC(=O)NCc1ccccc1OC,aci08+ami18,-9.35208478877565,15,6,0.5988483059998089,,False,False
+ary12+bor13,suzuki,Fc1cc(-c2ccoc2)ccn1,ary12+bor13,-9.313100827882463,12,1,0.3781635080001706,,False,False
+aci08+ami08,amide,CCCC(=O)N[C@H](C)c1ccccc1,aci08+ami08,-9.312039924161203,14,5,0.6144475950000015,,False,False
+ary02+bor02,suzuki,c1cc(-c2ccncc2)ccn1,ary02+bor02,-9.299150510433378,12,1,0.4116403140001239,,False,False
+ary09+bor13,suzuki,Fc1n[nH]c2ccc(-c3ccoc3)cc12,ary09+bor13,-9.285326747835432,15,1,0.3916006350000316,,False,False
+ary02+bor11,suzuki,c1cc(-c2ccncn2)ccn1,ary02+bor11 ary13+bor02,-9.278182141722981,12,1,0.3997793680000541,,False,False
+aci20+ami14,amide,Cn1ccnc1C(=O)Nc1ccncc1,aci20+ami14,-9.26240421068512,15,3,0.5341861420001806,,False,False
+ary08+bor11,suzuki,c1ccc(-c2ccncn2)cc1,ary08+bor11 ary13+bor07,-9.207474298426689,12,1,0.277750425000022,,False,False
+ary05+bor11,suzuki,Cc1n[nH]cc1-c1ccncn1,ary05+bor11 ary13+bor04,-9.125617882647035,12,1,0.37962796100009655,,False,False
+ary02+bor04,suzuki,Cc1n[nH]cc1-c1ccncc1,ary02+bor04 ary05+bor02,-9.084232663229292,12,1,0.3792577809999784,,False,False
+ary08+bor13,suzuki,c1ccc(-c2ccoc2)cc1,ary08+bor13,-9.08252099798645,11,1,0.2568019169998479,,False,False
+ary05+bor07,suzuki,Cc1n[nH]cc1-c1ccccc1,ary05+bor07 ary08+bor04,-9.04220020815328,12,1,0.39743054900009156,,False,False
+ary02+bor13,suzuki,c1cc(-c2ccoc2)ccn1,ary02+bor13,-9.015407399259372,11,1,0.3873009670001011,,False,False
+ary13+bor11,suzuki,c1cc(-c2ccncn2)ncn1,ary13+bor11,-8.983113972516279,12,1,0.3975057889999789,,False,False
+aci07+ami16,amide,COc1ccc(C(=O)NC2CCCC2)cc1OC,aci07+ami16,-8.96162552490399,18,5,0.3733448830000725,,False,False
+aci10+ami16,amide,O=C(NC1CCCC1)c1ccc(F)cc1,aci10+ami16,-8.861159045460187,15,3,0.5753805770000326,,False,False
+ary01+bor07,suzuki,c1ccc(-c2cn[nH]c2)cc1,ary01+bor07 ary08+bor01,-8.860846926767334,11,1,0.45621596799992403,,False,False
+ary05+bor04,suzuki,Cc1n[nH]cc1-c1c[nH]nc1C,ary05+bor04,-8.773991945138055,12,1,0.3506528380000873,,False,False
+aci08+ami14,amide,CCCC(=O)Nc1ccncc1,aci08+ami14,-8.726954829689404,12,4,0.49913285100001303,,False,False
+aci13+ami16,amide,Cc1cnn(CC(=O)NC2CCCC2)c1,aci13+ami16,-8.720405643117418,15,4,0.5462598819999585,,False,False
+ary13+bor13,suzuki,c1cc(-c2ccoc2)ncn1,ary13+bor13,-8.703225270193673,11,1,0.38262643500002014,,False,False
+ary01+bor02,suzuki,c1cc(-c2cn[nH]c2)ccn1,ary01+bor02 ary02+bor01,-8.655813871738065,11,1,0.3809405179999885,,False,False
+ary05+bor12,suzuki,CC(=O)Nc1cccc(-c2c[nH]nc2C)c1,ary05+bor12 ary14+bor04,-8.601515073269516,16,3,0.46395892900000035,,False,False
+ary01+bor04,suzuki,Cc1n[nH]cc1-c1cn[nH]c1,ary01+bor04 ary05+bor01,-8.50694587761582,11,1,0.39673800699983985,,False,False
+ary05+bor13,suzuki,Cc1n[nH]cc1-c1ccoc1,ary05+bor13,-8.444359742799413,11,1,0.40071192899995367,,False,False
+aci18+ami16,amide,CN(C)C(C(=O)NC1CCCC1)c1ccccc1,aci18+ami16,-8.362627567185887,18,5,0.4223292230001334,,False,False
+ary01+bor11,suzuki,c1cc(-c2cn[nH]c2)ncn1,ary01+bor11 ary13+bor01,-8.35255484847263,11,1,0.38069495400009146,,False,False
+aci08+ami04,amide,CCCC(=O)NCc1cccc(OC)c1,aci08+ami04,-8.279895788991922,15,6,0.632529341999998,,False,False
+aci20+ami16,amide,Cn1ccnc1C(=O)NC1CCCC1,aci20+ami16,-8.13568618543525,14,3,0.5356543460000012,,False,False
+ary01+bor13,suzuki,c1cc(-c2cn[nH]c2)co1,ary01+bor13,-8.064111115512532,10,1,0.38165618700008963,,False,False
+ary01+bor01,suzuki,c1n[nH]cc1-c1cn[nH]c1,ary01+bor01,-7.8903938051074185,10,1,0.30965659100002085,,False,False
+aci08+ami10,amide,CCCC(=O)Nc1ccccc1,aci08+ami10,-7.8374140553348965,12,4,0.34495323400005873,,False,False
+aci08+ami16,amide,CCCC(=O)NC1CCCC1,aci08+ami16,-7.823253198208903,11,4,0.5294673260000309,,False,False

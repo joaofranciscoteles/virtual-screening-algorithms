@@ -1,0 +1,23 @@
+ROC-AUC,actives in top 1%,EF 1%,actives in top 5%,EF 5%,similarity weight,scale
+0.657,2,1.98,16,3.17,0.0,standard_scores
+0.694,5,4.95,19,3.76,0.1,standard_scores
+0.726,7,6.93,24,4.75,0.2,standard_scores
+0.756,7,6.93,27,5.35,0.3,standard_scores
+0.782,8,7.92,28,5.54,0.4,standard_scores
+0.802,8,7.92,29,5.74,0.5,standard_scores
+0.815,9,8.91,32,6.34,0.6,standard_scores
+0.821,9,8.91,31,6.14,0.7,standard_scores
+0.82,9,8.91,29,5.74,0.8,standard_scores
+0.816,9,8.91,29,5.74,0.9,standard_scores
+0.807,9,8.91,28,5.54,1.0,standard_scores
+0.657,2,1.98,16,3.17,0.0,rank_fractions
+0.683,6,5.94,19,3.76,0.1,rank_fractions
+0.708,7,6.93,20,3.96,0.2,rank_fractions
+0.735,7,6.93,21,4.16,0.3,rank_fractions
+0.761,7,6.93,23,4.55,0.4,rank_fractions
+0.784,7,6.93,23,4.55,0.5,rank_fractions
+0.799,7,6.93,27,5.35,0.6,rank_fractions
+0.809,7,6.93,27,5.35,0.7,rank_fractions
+0.813,8,7.92,27,5.35,0.8,rank_fractions
+0.812,8,7.92,28,5.54,0.9,rank_fractions
+0.807,9,8.91,28,5.54,1.0,rank_fractions
